@@ -12,7 +12,7 @@ venv/
 # Uploads / outputs (don't commit video files)
 backend/uploads/
 backend/outputs/
-
+Paper/
 # SEA-RAFT weights (too large for GitHub)
 backend/sea_raft/models/*.pth
 ~/.cache/sea_raft/
