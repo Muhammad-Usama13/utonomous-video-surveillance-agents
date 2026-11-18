@@ -1,0 +1,3940 @@
+[
+ {
+  "dataset": "ped1",
+  "clip": "Test002",
+  "frame": 6,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.4154,
+   "flow_kinetic_index": 1.344,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test002",
+  "frame": 58,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 14,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 5.1373,
+   "flow_kinetic_index": 2.6423,
+   "kinetic_z": 3.3607,
+   "flow_entropy": 0.0252,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8512,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.03 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.851"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test002",
+  "frame": 64,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 4.7198,
+   "flow_kinetic_index": 3.4356,
+   "kinetic_z": 2.9432,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9982,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9073,
+   "reasoning_notes": [
+    "E_kin=0.98 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.60 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.907"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test003",
+  "frame": 105,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:10",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.0143,
+   "flow_kinetic_index": 1.6024,
+   "kinetic_z": 0.0643,
+   "flow_entropy": 0.0561,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0375,
+   "reasoning_notes": [
+    "E_kin=0.02 (g=0.85)",
+    "E_ent=0.06 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.037"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test003",
+  "frame": 166,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:16",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.3362,
+   "flow_kinetic_index": 1.008,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2672,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.4547,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.53 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.455"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test004",
+  "frame": 60,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.8263,
+   "flow_kinetic_index": 1.1888,
+   "kinetic_z": 0.1626,
+   "flow_entropy": 0.2391,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1259,
+   "reasoning_notes": [
+    "E_kin=0.05 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.126"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test004",
+  "frame": 152,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 15,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.0579,
+   "flow_kinetic_index": 1.3589,
+   "kinetic_z": 1.0047,
+   "flow_entropy": 0.2387,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6505,
+   "reasoning_notes": [
+    "E_kin=0.33 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.62 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.651"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test004",
+  "frame": 164,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:16",
+   "persons_detected": 15,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 4.5959,
+   "flow_kinetic_index": 1.2857,
+   "kinetic_z": 2.5427,
+   "flow_entropy": 0.2024,
+   "epistemic_reliability": 0.9998,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "high",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.7401,
+   "reasoning_notes": [
+    "E_kin=0.85 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.740"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 16,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:01",
+   "persons_detected": 13,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 4.6738,
+   "flow_kinetic_index": 1.8664,
+   "kinetic_z": 2.1738,
+   "flow_entropy": 0.046,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.8428,
+   "reasoning_notes": [
+    "E_kin=0.72 (g=0.85)",
+    "E_ent=0.05 (g=0.35)",
+    "E_sem=0.78 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.843"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 61,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5201,
+   "flow_kinetic_index": 1.2453,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2446,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0856,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.086"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 119,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.482,
+   "flow_kinetic_index": 1.2524,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2374,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.525,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.64 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.525"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 169,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:16",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.1733,
+   "flow_kinetic_index": 1.2594,
+   "kinetic_z": 0.0944,
+   "flow_entropy": 0.281,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1225,
+   "reasoning_notes": [
+    "E_kin=0.03 (g=0.85)",
+    "E_ent=0.28 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.122"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 181,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 12,
+   "vehicles_detected": 2,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.3209,
+   "flow_kinetic_index": 1.3337,
+   "kinetic_z": 0.3469,
+   "flow_entropy": 0.2456,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5806,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.25 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.581"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 113,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 12,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 8.484,
+   "flow_kinetic_index": 1.3234,
+   "kinetic_z": 6.7417,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9985,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8487,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.849"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 118,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 13,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 7.5995,
+   "flow_kinetic_index": 6.073,
+   "kinetic_z": 5.8572,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9961,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_panic",
+    "fight_or_aggression"
+   ],
+   "severity": "critical",
+   "classified_event": "crowd_panic",
+   "threat_score": 0.9416,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.83 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.942"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 119,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 6.7764,
+   "flow_kinetic_index": 5.7261,
+   "kinetic_z": 5.0341,
+   "flow_entropy": 0.1383,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9461,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.14 (g=0.35)",
+    "E_sem=0.83 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.946"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 185,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 13,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 5.6583,
+   "flow_kinetic_index": 2.0278,
+   "kinetic_z": 3.4412,
+   "flow_entropy": 0.1779,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9312,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.18 (g=0.35)",
+    "E_sem=0.68 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.931"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 198,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.2229,
+   "flow_kinetic_index": 1.432,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2037,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.421,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.50 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.421"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test007",
+  "frame": 138,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 15,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.3579,
+   "flow_kinetic_index": 0.9263,
+   "kinetic_z": 0.3547,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5304,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.64 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.530"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test008",
+  "frame": 80,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 17,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.8788,
+   "flow_kinetic_index": 1.1935,
+   "kinetic_z": 1.534,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6738,
+   "reasoning_notes": [
+    "E_kin=0.51 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.56 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.674"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test009",
+  "frame": 143,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.9189,
+   "flow_kinetic_index": 0.8855,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test013",
+  "frame": 42,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 15,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 4.6164,
+   "flow_kinetic_index": 3.0445,
+   "kinetic_z": 2.9451,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion",
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9326,
+   "reasoning_notes": [
+    "E_kin=0.98 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.79 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.933"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test014",
+  "frame": 4,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 12,
+   "vehicles_detected": 2,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.0481,
+   "flow_kinetic_index": 2.5781,
+   "kinetic_z": 2.5481,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.8603,
+   "reasoning_notes": [
+    "E_kin=0.85 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.66 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.860"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test014",
+  "frame": 10,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:01",
+   "persons_detected": 13,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.0198,
+   "flow_kinetic_index": 2.5658,
+   "kinetic_z": 2.5198,
+   "flow_entropy": 0.1788,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.889,
+   "reasoning_notes": [
+    "E_kin=0.84 (g=0.85)",
+    "E_ent=0.18 (g=0.35)",
+    "E_sem=0.78 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.889"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test014",
+  "frame": 126,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 4.2148,
+   "flow_kinetic_index": 3.9298,
+   "kinetic_z": 1.5933,
+   "flow_entropy": 0.2264,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.7648,
+   "reasoning_notes": [
+    "E_kin=0.53 (g=0.85)",
+    "E_ent=0.23 (g=0.35)",
+    "E_sem=0.71 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.765"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test014",
+  "frame": 186,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 12,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 1.697,
+   "flow_kinetic_index": 1.3928,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1423,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6476,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.14 (g=0.35)",
+    "E_sem=0.84 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.648"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.8766,
+   "flow_kinetic_index": 1.8766,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 64,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.0382,
+   "flow_kinetic_index": 1.0382,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 124,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.9987,
+   "flow_kinetic_index": 0.9987,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 142,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.1881,
+   "flow_kinetic_index": 4.9693,
+   "kinetic_z": 4.0592,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9393,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.79 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.939"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 143,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.043,
+   "flow_kinetic_index": 4.6283,
+   "kinetic_z": 3.9141,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9974,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.935,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.76 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.935"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 188,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 7,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.6316,
+   "flow_kinetic_index": 1.5438,
+   "kinetic_z": 0.2414,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.4246,
+   "reasoning_notes": [
+    "E_kin=0.08 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.51 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.425"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test016",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5186,
+   "flow_kinetic_index": 1.2797,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2601,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.091,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.26 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.091"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test016",
+  "frame": 137,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.1277,
+   "flow_kinetic_index": 2.7097,
+   "kinetic_z": 0.7835,
+   "flow_entropy": 0.195,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6303,
+   "reasoning_notes": [
+    "E_kin=0.26 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.630"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test016",
+  "frame": 148,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.0463,
+   "flow_kinetic_index": 1.6879,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.4073,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.54 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.407"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test017",
+  "frame": 4,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.1557,
+   "flow_kinetic_index": 1.9445,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1896,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0664,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.19 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.066"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test017",
+  "frame": 20,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.9734,
+   "flow_kinetic_index": 2.5443,
+   "kinetic_z": 1.2756,
+   "flow_entropy": 0.1327,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.7213,
+   "reasoning_notes": [
+    "E_kin=0.43 (g=0.85)",
+    "E_ent=0.13 (g=0.35)",
+    "E_sem=0.72 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.721"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test017",
+  "frame": 64,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.2654,
+   "flow_kinetic_index": 1.2126,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test017",
+  "frame": 139,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5449,
+   "flow_kinetic_index": 1.2358,
+   "kinetic_z": 0.1468,
+   "flow_entropy": 0.3059,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1442,
+   "reasoning_notes": [
+    "E_kin=0.05 (g=0.85)",
+    "E_ent=0.31 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.144"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test018",
+  "frame": 44,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.1477,
+   "flow_kinetic_index": 0.9744,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0481,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0168,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.05 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.017"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test018",
+  "frame": 117,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 11,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 6.2487,
+   "flow_kinetic_index": 6.1926,
+   "kinetic_z": 4.2833,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9925,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8436,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.844"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 11,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:01",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.476,
+   "flow_kinetic_index": 1.4533,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 66,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 7,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.4045,
+   "flow_kinetic_index": 1.1379,
+   "kinetic_z": 0.6527,
+   "flow_entropy": 0.0986,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6306,
+   "reasoning_notes": [
+    "E_kin=0.22 (g=0.85)",
+    "E_ent=0.10 (g=0.35)",
+    "E_sem=0.71 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.631"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 96,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 1.9431,
+   "flow_kinetic_index": 1.9431,
+   "kinetic_z": 0.1654,
+   "flow_entropy": 0.2875,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "high",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.6441,
+   "reasoning_notes": [
+    "E_kin=0.06 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.78 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.644"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 126,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 3.4219,
+   "flow_kinetic_index": 3.4219,
+   "kinetic_z": 1.6539,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9997,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.7768,
+   "reasoning_notes": [
+    "E_kin=0.55 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.77 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.777"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 135,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 4.325,
+   "flow_kinetic_index": 4.325,
+   "kinetic_z": 2.557,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "high",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.7245,
+   "reasoning_notes": [
+    "E_kin=0.85 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.724"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test019",
+  "frame": 156,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.14,
+   "flow_kinetic_index": 1.14,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.8781,
+   "flow_kinetic_index": 1.7434,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2789,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0976,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.28 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.098"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 51,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 5,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 6.7773,
+   "flow_kinetic_index": 6.0843,
+   "kinetic_z": 5.3117,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9981,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9173,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.61 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.917"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 53,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 5,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 5.5731,
+   "flow_kinetic_index": 5.5264,
+   "kinetic_z": 4.1075,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.996,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9209,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.921"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 113,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 5,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.4797,
+   "flow_kinetic_index": 1.6843,
+   "kinetic_z": 1.0141,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.7205,
+   "reasoning_notes": [
+    "E_kin=0.34 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.81 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.721"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 147,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 1.2934,
+   "flow_kinetic_index": 1.2934,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "high",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.6207,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.83 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.621"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test020",
+  "frame": 173,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:17",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 1.0349,
+   "flow_kinetic_index": 1.0349,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9998,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.4361,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.58 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.436"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test022",
+  "frame": 111,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.8003,
+   "flow_kinetic_index": 0.7505,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test022",
+  "frame": 182,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.2596,
+   "flow_kinetic_index": 1.2596,
+   "kinetic_z": 0.1259,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9993,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0356,
+   "reasoning_notes": [
+    "E_kin=0.04 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.036"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test023",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.2534,
+   "flow_kinetic_index": 1.2534,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2475,
+   "epistemic_reliability": 0.9982,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0865,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.25 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.086"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test023",
+  "frame": 42,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "motorcycle"
+   ],
+   "mean_motion": 1.3978,
+   "flow_kinetic_index": 1.0844,
+   "kinetic_z": 0.1904,
+   "flow_entropy": 0.2565,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5457,
+   "reasoning_notes": [
+    "E_kin=0.06 (g=0.85)",
+    "E_ent=0.26 (g=0.35)",
+    "E_sem=0.63 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.546"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test023",
+  "frame": 64,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.0441,
+   "flow_kinetic_index": 0.9932,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1061,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0371,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.11 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.037"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test023",
+  "frame": 110,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:11",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "motorcycle"
+   ],
+   "mean_motion": 1.663,
+   "flow_kinetic_index": 0.8995,
+   "kinetic_z": 0.4864,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5101,
+   "reasoning_notes": [
+    "E_kin=0.16 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.58 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.510"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test023",
+  "frame": 146,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.0567,
+   "flow_kinetic_index": 2.0567,
+   "kinetic_z": 0.1643,
+   "flow_entropy": 0.365,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1684,
+   "reasoning_notes": [
+    "E_kin=0.05 (g=0.85)",
+    "E_ent=0.36 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.168"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test024",
+  "frame": 46,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 2.2836,
+   "flow_kinetic_index": 1.0633,
+   "kinetic_z": 0.1316,
+   "flow_entropy": 0.2126,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5139,
+   "reasoning_notes": [
+    "E_kin=0.04 (g=0.85)",
+    "E_ent=0.21 (g=0.35)",
+    "E_sem=0.61 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.514"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test024",
+  "frame": 106,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:10",
+   "persons_detected": 13,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 1.0818,
+   "flow_kinetic_index": 1.0818,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5672,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.76 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.567"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test024",
+  "frame": 158,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 5.1413,
+   "flow_kinetic_index": 5.1413,
+   "kinetic_z": 3.3372,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9972,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9375,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.79 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.938"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test024",
+  "frame": 174,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:17",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.1179,
+   "flow_kinetic_index": 1.0503,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2214,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0775,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.22 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.077"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test025",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 6,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.0491,
+   "flow_kinetic_index": 1.028,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2954,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1034,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.30 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.103"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test025",
+  "frame": 64,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.9921,
+   "flow_kinetic_index": 1.9921,
+   "kinetic_z": 0.2686,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0761,
+   "reasoning_notes": [
+    "E_kin=0.09 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.076"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test025",
+  "frame": 130,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 6.6153,
+   "flow_kinetic_index": 4.6701,
+   "kinetic_z": 3.6595,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9754,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8291,
+   "reasoning_notes": [
+    "E_kin=0.98 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.98",
+    "S_threat=0.829"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test025",
+  "frame": 137,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.3388,
+   "flow_kinetic_index": 1.265,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test025",
+  "frame": 197,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.6433,
+   "flow_kinetic_index": 1.4053,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test026",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5623,
+   "flow_kinetic_index": 1.1801,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test026",
+  "frame": 74,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:07",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.6596,
+   "flow_kinetic_index": 1.3362,
+   "kinetic_z": 0.1814,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0514,
+   "reasoning_notes": [
+    "E_kin=0.06 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.051"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test026",
+  "frame": 106,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:10",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.8539,
+   "flow_kinetic_index": 1.6379,
+   "kinetic_z": 0.3146,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.4824,
+   "reasoning_notes": [
+    "E_kin=0.10 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.58 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.482"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test026",
+  "frame": 145,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.6342,
+   "flow_kinetic_index": 1.483,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2812,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0984,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.28 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.098"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test026",
+  "frame": 181,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.8986,
+   "flow_kinetic_index": 1.0823,
+   "kinetic_z": 0.1606,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.4793,
+   "reasoning_notes": [
+    "E_kin=0.05 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.61 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.479"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test027",
+  "frame": 20,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.2173,
+   "flow_kinetic_index": 1.7228,
+   "kinetic_z": 0.0123,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6154,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.82 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.615"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test027",
+  "frame": 46,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 8,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 1.683,
+   "flow_kinetic_index": 1.3574,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.5292,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.71 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.529"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test027",
+  "frame": 80,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.1491,
+   "flow_kinetic_index": 2.1491,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6013,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.80 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.601"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test027",
+  "frame": 108,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:10",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 4.9613,
+   "flow_kinetic_index": 4.9613,
+   "kinetic_z": 2.7563,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9985,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8891,
+   "reasoning_notes": [
+    "E_kin=0.92 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.66 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.889"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test028",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.195,
+   "flow_kinetic_index": 1.0097,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0685,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.024,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.07 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.024"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test028",
+  "frame": 64,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.0,
+   "flow_kinetic_index": 0.0,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9998,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test028",
+  "frame": 127,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.3249,
+   "flow_kinetic_index": 1.3249,
+   "kinetic_z": 0.371,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1051,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.105"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test028",
+  "frame": 171,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:17",
+   "persons_detected": 5,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.7644,
+   "flow_kinetic_index": 1.631,
+   "kinetic_z": 0.2981,
+   "flow_entropy": 0.314,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5587,
+   "reasoning_notes": [
+    "E_kin=0.10 (g=0.85)",
+    "E_ent=0.31 (g=0.35)",
+    "E_sem=0.61 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.559"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test029",
+  "frame": 9,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 7.3359,
+   "flow_kinetic_index": 6.3656,
+   "kinetic_z": 4.8359,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9673,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8222,
+   "reasoning_notes": [
+    "E_kin=0.97 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.97",
+    "S_threat=0.822"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test029",
+  "frame": 17,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:01",
+   "persons_detected": 6,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.6978,
+   "flow_kinetic_index": 0.6978,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test029",
+  "frame": 77,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:07",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.1974,
+   "flow_kinetic_index": 2.0386,
+   "kinetic_z": 0.3569,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.4905,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.58 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.491"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test029",
+  "frame": 97,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 6.2456,
+   "flow_kinetic_index": 5.2854,
+   "kinetic_z": 1.0342,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9935,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6385,
+   "reasoning_notes": [
+    "E_kin=0.34 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.638"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test029",
+  "frame": 137,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.4093,
+   "flow_kinetic_index": 1.4093,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test030",
+  "frame": 4,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.7573,
+   "flow_kinetic_index": 1.1428,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9897,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test030",
+  "frame": 64,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5487,
+   "flow_kinetic_index": 1.1673,
+   "kinetic_z": 0.0195,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0055,
+   "reasoning_notes": [
+    "E_kin=0.01 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.006"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test030",
+  "frame": 128,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.1866,
+   "flow_kinetic_index": 1.0822,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test030",
+  "frame": 190,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.3243,
+   "flow_kinetic_index": 1.7675,
+   "kinetic_z": 1.3989,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.7045,
+   "reasoning_notes": [
+    "E_kin=0.47 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.68 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.705"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 9,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.5989,
+   "flow_kinetic_index": 1.6006,
+   "kinetic_z": 1.0989,
+   "flow_entropy": 0.1988,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6043,
+   "reasoning_notes": [
+    "E_kin=0.37 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.51 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.604"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 17,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:01",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.7838,
+   "flow_kinetic_index": 1.4507,
+   "kinetic_z": 0.2838,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0804,
+   "reasoning_notes": [
+    "E_kin=0.09 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.080"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 48,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:04",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 7.4767,
+   "flow_kinetic_index": 5.1768,
+   "kinetic_z": 4.43,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9962,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9386,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.80 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.939"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 90,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.2953,
+   "flow_kinetic_index": 1.6505,
+   "kinetic_z": 0.0135,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.4481,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.59 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.448"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 132,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.062,
+   "flow_kinetic_index": 2.6869,
+   "kinetic_z": 2.7337,
+   "flow_entropy": 0.1766,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9222,
+   "reasoning_notes": [
+    "E_kin=0.91 (g=0.85)",
+    "E_ent=0.18 (g=0.35)",
+    "E_sem=0.84 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.922"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 191,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.5738,
+   "flow_kinetic_index": 1.3584,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0418,
+   "epistemic_reliability": 0.9995,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0146,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.04 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.015"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 22,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.5182,
+   "flow_kinetic_index": 1.9419,
+   "kinetic_z": 1.4338,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6939,
+   "reasoning_notes": [
+    "E_kin=0.48 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.694"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 27,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 10,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.3205,
+   "flow_kinetic_index": 2.1189,
+   "kinetic_z": 3.2361,
+   "flow_entropy": 0.2302,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9455,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.23 (g=0.35)",
+    "E_sem=0.81 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.945"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 56,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.2298,
+   "flow_kinetic_index": 0.9761,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1973,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0691,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.069"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 99,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 7.6935,
+   "flow_kinetic_index": 2.0338,
+   "kinetic_z": 5.078,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion",
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9073,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.51 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.907"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 128,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.014,
+   "flow_kinetic_index": 0.9173,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1833,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0642,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.18 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.064"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test032",
+  "frame": 193,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.0282,
+   "flow_kinetic_index": 1.5504,
+   "kinetic_z": 0.3486,
+   "flow_entropy": 0.2105,
+   "epistemic_reliability": 0.9988,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.165,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.21 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.165"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 61,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 7.6579,
+   "flow_kinetic_index": 4.8074,
+   "kinetic_z": 5.0998,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9884,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion",
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.9387,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.82 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.939"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 65,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:06",
+   "persons_detected": 13,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 9.5008,
+   "flow_kinetic_index": 6.8394,
+   "kinetic_z": 6.9427,
+   "flow_entropy": 0.2675,
+   "epistemic_reliability": 0.9922,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_panic",
+    "fight_or_aggression"
+   ],
+   "severity": "critical",
+   "classified_event": "crowd_panic",
+   "threat_score": 0.9494,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.86 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.949"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 121,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 8.1007,
+   "flow_kinetic_index": 5.8794,
+   "kinetic_z": 5.8861,
+   "flow_entropy": 0.1194,
+   "epistemic_reliability": 0.9877,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8462,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.12 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.846"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 141,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.0951,
+   "flow_kinetic_index": 1.3584,
+   "kinetic_z": 0.2667,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0756,
+   "reasoning_notes": [
+    "E_kin=0.09 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.076"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test034",
+  "frame": 23,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.4315,
+   "flow_kinetic_index": 3.187,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2149,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.485,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.21 (g=0.35)",
+    "E_sem=0.59 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.485"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test034",
+  "frame": 27,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.3724,
+   "flow_kinetic_index": 2.3321,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2702,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0946,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.095"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test034",
+  "frame": 90,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.6558,
+   "flow_kinetic_index": 1.0075,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1947,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0681,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.19 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.068"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test035",
+  "frame": 90,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 11,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 5.6677,
+   "flow_kinetic_index": 0.9107,
+   "kinetic_z": 4.5094,
+   "flow_entropy": 0.2053,
+   "epistemic_reliability": 0.996,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8576,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.858"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test035",
+  "frame": 99,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 11,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.5031,
+   "flow_kinetic_index": 1.4131,
+   "kinetic_z": 2.3448,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.8015,
+   "reasoning_notes": [
+    "E_kin=0.78 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.54 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.802"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test035",
+  "frame": 162,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:16",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 1.6612,
+   "flow_kinetic_index": 1.2427,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.000"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 9,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:00",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 0.8895,
+   "flow_kinetic_index": 0.8895,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.1723,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0603,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.17 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.060"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 35,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:03",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.5457,
+   "flow_kinetic_index": 1.5095,
+   "kinetic_z": 1.5041,
+   "flow_entropy": 0.2025,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.723,
+   "reasoning_notes": [
+    "E_kin=0.50 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.64 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.723"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 95,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:09",
+   "persons_detected": 9,
+   "vehicles_detected": 2,
+   "ood_labels": [
+    "bicycle",
+    "car"
+   ],
+   "mean_motion": 3.0672,
+   "flow_kinetic_index": 3.0672,
+   "kinetic_z": 1.9502,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9966,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "critical",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.8051,
+   "reasoning_notes": [
+    "E_kin=0.65 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.75 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.805"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 102,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:10",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "car"
+   ],
+   "mean_motion": 4.752,
+   "flow_kinetic_index": 3.9621,
+   "kinetic_z": 3.635,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9996,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.934,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.75 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.934"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 121,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.1615,
+   "flow_kinetic_index": 1.0127,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.127,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "medium",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.4084,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.13 (g=0.35)",
+    "E_sem=0.51 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.408"
+   ]
+  }
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 160,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:16",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 1.3389,
+   "flow_kinetic_index": 1.0377,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5156,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.69 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.516"
+   ]
+  }
+ }
+]

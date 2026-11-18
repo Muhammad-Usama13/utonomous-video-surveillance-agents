@@ -1,9 +1,6 @@
-# ─── PyTorch CUDA 12.1 (RTX 30xx/40xx) ──────────────────────
-# Install these FIRST with the CUDA index:
-#   pip install torch==2.3.0+cu121 torchvision==0.18.0+cu121 torchaudio==2.3.0+cu121 \
-#       --index-url https://download.pytorch.org/whl/cu121
-# Then install the rest:
-#   pip install -r requirements.txt
+# PyTorch must match your CUDA runtime, so install it first from https://pytorch.org/get-started/locally/
+# The published results were produced with torch 2.14.1+cu130 (CUDA 13.0, Python 3.12.3).
+# Then:  pip install -r requirements.txt
 
 # ─── Computer Vision ─────────────────────────────────────────
 ultralytics==8.2.0

@@ -11,6 +11,7 @@ Routes:
   WS     /ws/{session_id}     – Real-time progress & alerts
   GET    /outputs/{path}      – Serve saved frames/clips
   GET    /uploads/{path}      – Serve original uploaded videos
+  /api/benchmarks/...         – Published benchmark results and verification (api/benchmarks.py)
 """
 import warnings
 # Suppress torch.load FutureWarning from ultralytics (safe — we trust our own weights)
@@ -45,6 +46,7 @@ import os
 import mimetypes
 import subprocess
 import shutil
+import json
 from pathlib import Path
 from datetime import datetime
 from typing import Optional, List
@@ -64,6 +66,7 @@ from core.database import init_db, get_db, SessionModel, IncidentModel
 from core.schemas import SessionStatus, Incident, AnalysisResult
 from core.pipeline import SurveillancePipeline
 from agents.alert_agent import AlertAgent
+from api import benchmarks as benchmarks_api
 
 
 # ── App setup ─────────────────────────────────────────────────────────────────
@@ -636,6 +639,23 @@ async def gpu_info():
         return {"available": False, "reason": "CUDA not detected"}
     except ImportError:
         return {"available": False, "reason": "PyTorch not installed"}
+
+
+# ── Benchmark results & verification ──────────────────────────────────────────
+
+async def _start_live_session(session_id: str, video_path: Path, video_name: str):
+    """Create a session for an H.264 clip already written to the upload dir and analyse it."""
+    web_path = Path(settings.UPLOAD_DIR) / f"{session_id}_web.mp4"
+    shutil.copy2(str(video_path), str(web_path))
+    from core.database import AsyncSessionLocal
+    async with AsyncSessionLocal() as db:
+        db.add(SessionModel(session_id=session_id, video_name=video_name, status="processing"))
+        await db.commit()
+    asyncio.create_task(run_analysis(session_id, str(video_path), video_name))
+
+
+benchmarks_api.register_live_session_starter(_start_live_session)
+app.include_router(benchmarks_api.router)
 
 
 # ── Dev runner ────────────────────────────────────────────────────────────────

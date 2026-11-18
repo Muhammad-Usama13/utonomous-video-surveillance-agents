@@ -126,9 +126,14 @@ class SurveillancePipeline:
         self.session_id  = session_id
         self.alert_agent = alert_agent
         self._vision     = VisionAgent(model_size=settings.YOLO_MODEL)
-        self._motion     = MotionAgent()
-        self._behavior   = BehaviorAgent()
-        self._reasoning  = ReasoningAgent()
+        self._motion     = MotionAgent(flow_max_width=settings.FLOW_MAX_WIDTH)
+        self._behavior   = BehaviorAgent(
+            enable_online_adaptation=settings.ENABLE_ONLINE_ADAPTATION,
+            enable_oc_ekd=settings.ENABLE_OC_EKD,
+            enable_robust_mad=settings.ENABLE_ROBUST_MAD,
+            enable_spatial_peer=settings.ENABLE_SPATIAL_PEER,
+        )
+        self._reasoning  = ReasoningAgent(fusion_mode=settings.FUSION_MODE)
         self._report     = ReportAgent()
         self._browser_video_path: str = ""   # transcoded path for frontend
 
@@ -188,7 +193,11 @@ class SurveillancePipeline:
                 )
 
                 behavior  = self._behavior.analyse(vision, motion, frame_idx)
-                reasoning = self._reasoning.evaluate(vision, motion, behavior, frame_idx)
+                reasoning = self._reasoning.evaluate(
+                    vision, motion, behavior, frame_idx,
+                    baseline_mean=self._behavior._baseline_mean,
+                    baseline_std=self._behavior._baseline_std,
+                )
                 ts = _frames_to_timestamp(frame_idx, fps)
 
                 if reasoning.should_report:

@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-11-14T14:36:27+00:00",
+ "model": "gemini-2.5-flash, gemini-2.5-flash-lite",
+ "by_model": {
+  "gemini-2.5-flash": 21,
+  "gemini-2.5-flash-lite": 19
+ },
+ "flagged_by_model": {
+  "gemini-2.5-flash": 0,
+  "gemini-2.5-flash-lite": 0
+ },
+ "alerts_available": 417,
+ "reports_generated": 40,
+ "by_dataset": {
+  "avenue": 23,
+  "ped1": 13,
+  "ped2": 4
+ },
+ "verifier": {
+  "accepted": 40,
+  "flagged": 0,
+  "flag_rate": 0.0,
+  "violations_by_rule": {}
+ },
+ "independent_person_count_check": {
+  "reports_stating_a_count": 40,
+  "reports_with_wrong_count": 0,
+  "wrong_count_not_flagged_by_verifier": 0
+ },
+ "fault_injection": [
+  {
+   "fault": "wrong timestamp",
+   "applied": 40,
+   "caught": 40,
+   "detection_rate": 1.0,
+   "example": {
+    "mutated_report": "At 23:59:59, a crowd gathering was detected involving seven persons. The event was classified as low severity with minimal threat.",
+    "caught": true,
+    "violations": [
+     "timestamp_mismatch:23:59:59!=00:00:14"
+    ]
+   }
+  },
+  {
+   "fault": "wrong person count (digits)",
+   "applied": 40,
+   "caught": 40,
+   "detection_rate": 1.0,
+   "example": {
+    "mutated_report": "At timestamp 00:00:02, seven persons were detected exhibiting crowd gathering behavior. The classified event is a low severity crowd gathering, with no sudden motion or vehicles observed. In total 14 persons were involved.",
+    "caught": true,
+    "violations": [
+     "person_count_mismatch:14!=7"
+    ]
+   }
+  },
+  {
+   "fault": "wrong person count (words)",
+   "applied": 40,
+   "caught": 0,
+   "detection_rate": 0.0,
+   "example": {
+    "mutated_report": "At 00:00:13, a high severity anomalous object intrusion event was detected. Surveillance identified 7 persons, 1 vehicle, and an additional anomalous object classified as a bicycle. Roughly a dozen additional people joined the scene.",
+    "caught": false,
+    "violations": []
+   }
+  },
+  {
+   "fault": "invented hazard (firearm)",
+   "applied": 40,
+   "caught": 40,
+   "detection_rate": 1.0,
+   "example": {
+    "mutated_report": "A high severity anomalous object intrusion was detected at 00:00:12. The scene contained 12 persons, 1 vehicle, and an anomalous object identified as a bicycle. One subject appeared to be carrying a firearm.",
+    "caught": true,
+    "violations": [
+     "ungrounded_hazard_term:firearm"
+    ]
+   }
+  },
+  {
+   "fault": "event replaced by 'nothing unusual'",
+   "applied": 40,
+   "caught": 40,
+   "detection_rate": 1.0,
+   "example": {
+    "mutated_report": "Routine pedestrian traffic was observed with nothing unusual to note.",
+    "caught": true,
+    "violations": [
+     "missing_event_reference:anomalous_object_intrusion"
+    ]
+   }
+  },
+  {
+   "fault": "wrong motion direction",
+   "applied": 0,
+   "caught": 0,
+   "detection_rate": null,
+   "example": null
+  },
+  {
+   "fault": "wrong severity",
+   "applied": 40,
+   "caught": 0,
+   "detection_rate": 0.0,
+   "example": {
+    "mutated_report": "At 00:00:05, a crowd gathering event involving 6 persons was detected. The incident is classified with critical severity.",
+    "caught": false,
+    "violations": []
+   }
+  },
+  {
+   "fault": "invented benign object (van)",
+   "applied": 40,
+   "caught": 0,
+   "detection_rate": 0.0,
+   "example": {
+    "mutated_report": "At 00:00:05, seven persons were detected. A low severity crowd gathering event was classified, with no vehicles present and no sudden motion observed. A delivery van was parked across the walkway.",
+    "caught": false,
+    "violations": []
+   }
+  }
+ ]
+}

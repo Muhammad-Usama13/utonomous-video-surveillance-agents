@@ -1,0 +1,174 @@
+{
+ "dataset": "ped2",
+ "title": "UCSD Ped2",
+ "generated_at": "2026-11-14T10:43:24+00:00",
+ "stride": 1,
+ "perturbation": "low_light_035",
+ "seed": 0,
+ "resolution": "360x240",
+ "n_clips": 12,
+ "n_frames": 2010,
+ "n_anomalous_frames": 1648,
+ "anomalous_fraction": 0.8199,
+ "n_clips_with_pixel_gt": 12,
+ "training_calibration": {},
+ "latency_ms": {
+  "vision_ms": {
+   "mean": 8.12,
+   "p95": 8.83
+  },
+  "flow_ms": {
+   "mean": 27.45,
+   "p95": 28.19
+  },
+  "postproc_ms": {
+   "mean": 7.48,
+   "p95": 8.57
+  },
+  "total_mean": 43.05,
+  "frames_per_second": 23.23
+ },
+ "mean_flow_reliability": 1.0,
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "python": "3.12.3"
+ },
+ "methods": {
+  "Farneback P99": {
+   "config": {
+    "type": "farneback_p99"
+   },
+   "micro_auroc": 0.9322,
+   "micro_auroc_ci95": [
+    0.8372,
+    0.982
+   ],
+   "macro_auroc": 0.9498,
+   "macro_clips": 8,
+   "average_precision": 0.9848,
+   "eer": 0.1408,
+   "pixel": {
+    "pixel_auroc": 0.979,
+    "pixel_ap": 0.3885,
+    "n_pos_px": 1979425,
+    "n_neg_px": 171684575
+   }
+  },
+  "AVSA motion-only": {
+   "config": {
+    "type": "avsa",
+    "epi": true,
+    "ent": true,
+    "oc_ekd": true,
+    "mad": true,
+    "peer": true,
+    "sem": false,
+    "fusion": "noisy_or",
+    "calibration": "online",
+    "sustain": 5
+   },
+   "micro_auroc": 0.7791,
+   "micro_auroc_ci95": [
+    0.6702,
+    0.8809
+   ],
+   "macro_auroc": 0.87,
+   "macro_clips": 8,
+   "average_precision": 0.9444,
+   "eer": 0.2875,
+   "pixel": {
+    "pixel_auroc": 0.9766,
+    "pixel_ap": 0.7353,
+    "n_pos_px": 1973931,
+    "n_neg_px": 170653269
+   },
+   "events": {
+    "n_events": 12,
+    "events_detected": 6,
+    "event_recall": 0.5,
+    "n_alerts": 15,
+    "false_alerts": 4,
+    "false_alerts_per_1k_normal_frames": 11.05,
+    "median_delay_frames": 9.0
+   }
+  },
+  "AVSA": {
+   "config": {
+    "type": "avsa",
+    "epi": true,
+    "ent": true,
+    "oc_ekd": true,
+    "mad": true,
+    "peer": true,
+    "sem": true,
+    "fusion": "noisy_or",
+    "calibration": "online",
+    "sustain": 5
+   },
+   "micro_auroc": 0.92,
+   "micro_auroc_ci95": [
+    0.8566,
+    0.9737
+   ],
+   "macro_auroc": 0.9277,
+   "macro_clips": 8,
+   "average_precision": 0.9824,
+   "eer": 0.1547,
+   "pixel": {
+    "pixel_auroc": 0.9801,
+    "pixel_ap": 0.7747,
+    "n_pos_px": 1973931,
+    "n_neg_px": 170653269
+   },
+   "events": {
+    "n_events": 12,
+    "events_detected": 11,
+    "event_recall": 0.9167,
+    "n_alerts": 37,
+    "false_alerts": 5,
+    "false_alerts_per_1k_normal_frames": 13.812,
+    "median_delay_frames": 8.0
+   }
+  },
+  "w/o MoL reliability": {
+   "config": {
+    "type": "avsa",
+    "epi": false,
+    "ent": true,
+    "oc_ekd": true,
+    "mad": true,
+    "peer": true,
+    "sem": true,
+    "fusion": "noisy_or",
+    "calibration": "online",
+    "sustain": 5
+   },
+   "micro_auroc": 0.92,
+   "micro_auroc_ci95": [
+    0.8566,
+    0.9736
+   ],
+   "macro_auroc": 0.9277,
+   "macro_clips": 8,
+   "average_precision": 0.9824,
+   "eer": 0.1547,
+   "pixel": {
+    "pixel_auroc": 0.9801,
+    "pixel_ap": 0.7747,
+    "n_pos_px": 1973931,
+    "n_neg_px": 170653269
+   },
+   "events": {
+    "n_events": 12,
+    "events_detected": 11,
+    "event_recall": 0.9167,
+    "n_alerts": 37,
+    "false_alerts": 5,
+    "false_alerts_per_1k_normal_frames": 13.812,
+    "median_delay_frames": 8.0
+   }
+  }
+ }
+}

@@ -1,0 +1,144 @@
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=1, 19 methods) ===
+/home/muhammad-usama/Desktop/PRojects/autonomous-video-surveillance-agents/backend/venv/lib/python3.12/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/TensorShape.cpp:4221.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+  [calibration] ped2: 16 training clips, 2534 frames, 108s
+  [ 1/12] Test001: 180 frames (17s elapsed, 180 total)
+  [ 2/12] Test002: 180 frames (34s elapsed, 360 total)
+  [ 3/12] Test003: 150 frames (49s elapsed, 510 total)
+  [ 4/12] Test004: 180 frames (66s elapsed, 690 total)
+  [ 5/12] Test005: 150 frames (80s elapsed, 840 total)
+  [ 6/12] Test006: 180 frames (97s elapsed, 1020 total)
+  [ 7/12] Test007: 180 frames (114s elapsed, 1200 total)
+  [ 8/12] Test008: 180 frames (131s elapsed, 1380 total)
+  [ 9/12] Test009: 120 frames (143s elapsed, 1500 total)
+  [10/12] Test010: 150 frames (156s elapsed, 1650 total)
+  [11/12] Test011: 180 frames (174s elapsed, 1830 total)
+  [12/12] Test012: 180 frames (191s elapsed, 2010 total)
+  MOG2 foreground ratio                  AUROC=0.7628 [0.563,0.904] AP=0.9245  px-AUROC=0.9655 px-AP=0.1737
+  Farneback Q75                          AUROC=0.8767 [0.839,0.921] AP=0.9681  px-AUROC=0.9745 px-AP=0.3144
+  Farneback P99                          AUROC=0.9112 [0.787,0.979] AP=0.9799  px-AUROC=0.9745 px-AP=0.3144
+  Linear fusion (v1)                     AUROC=0.7378 [0.584,0.867] AP=0.9276  px-AUROC=0.9567 px-AP=0.6205
+  AVSA motion-only                       AUROC=0.7708 [0.668,0.866] AP=0.9400  px-AUROC=0.9785 px-AP=0.7342
+  AVSA                                   AUROC=0.9158 [0.851,0.972] AP=0.9809  px-AUROC=0.9818 px-AP=0.7735
+  AVSA motion-only (train-calibrated)    AUROC=0.8596 [0.780,0.931] AP=0.9656  px-AUROC=0.9786 px-AP=0.7369
+  AVSA (train-calibrated)                AUROC=0.9176 [0.848,0.976] AP=0.9818  px-AUROC=0.9819 px-AP=0.7749
+  w/o OC-EKD                             AUROC=0.9199 [0.862,0.971] AP=0.9829  px-AUROC=0.9769 px-AP=0.7489
+  w/o MoL reliability                    AUROC=0.9158 [0.851,0.972] AP=0.9809  px-AUROC=0.9818 px-AP=0.7735
+  w/o spatial-peer z                     AUROC=0.9158 [0.851,0.972] AP=0.9809  px-AUROC=0.9493 px-AP=0.6912
+  w/o median-MAD                         AUROC=0.9171 [0.854,0.972] AP=0.9811  px-AUROC=0.9818 px-AP=0.7735
+  w/o directional entropy                AUROC=0.8958 [0.792,0.971] AP=0.9700  px-AUROC=0.9764 px-AP=0.7782
+  w/o semantic prior                     AUROC=0.7708 [0.668,0.866] AP=0.9400  px-AUROC=0.9785 px-AP=0.7342
+  w/o Noisy-OR (linear)                  AUROC=0.5943 [0.435,0.769] AP=0.8533  px-AUROC=0.9818 px-AP=0.7735
+  AVSA-core (no OC-EKD, no MoL)          AUROC=0.9199 [0.862,0.971] AP=0.9829  px-AUROC=0.9769 px-AP=0.7489
+  K=1                                    AUROC=0.9161 [0.851,0.972] AP=0.9809  px-AUROC=0.9818 px-AP=0.7735
+  K=3                                    AUROC=0.9159 [0.852,0.972] AP=0.9809  px-AUROC=0.9818 px-AP=0.7735
+  K=8                                    AUROC=0.9160 [0.851,0.972] AP=0.9809  px-AUROC=0.9818 px-AP=0.7735
+
+=== UCSD Ped1  (stride k=1, 19 methods) ===
+  [calibration] ped1: 34 training clips, 6654 frames, 185s
+  [ 1/36] Test001: 200 frames (11s elapsed, 200 total)
+  [ 2/36] Test002: 200 frames (20s elapsed, 400 total)
+  [ 3/36] Test003: 200 frames (31s elapsed, 600 total)
+  [ 4/36] Test004: 200 frames (42s elapsed, 800 total)
+  [ 5/36] Test005: 200 frames (52s elapsed, 1000 total)
+  [ 6/36] Test006: 200 frames (63s elapsed, 1200 total)
+  [ 7/36] Test007: 200 frames (73s elapsed, 1400 total)
+  [ 8/36] Test008: 200 frames (83s elapsed, 1600 total)
+  [ 9/36] Test009: 200 frames (93s elapsed, 1800 total)
+  [10/36] Test010: 200 frames (103s elapsed, 2000 total)
+  [11/36] Test011: 200 frames (113s elapsed, 2200 total)
+  [12/36] Test012: 200 frames (123s elapsed, 2400 total)
+  [13/36] Test013: 200 frames (134s elapsed, 2600 total)
+  [14/36] Test014: 200 frames (145s elapsed, 2800 total)
+  [15/36] Test015: 200 frames (154s elapsed, 3000 total)
+  [16/36] Test016: 200 frames (164s elapsed, 3200 total)
+  [17/36] Test017: 200 frames (174s elapsed, 3400 total)
+  [18/36] Test018: 200 frames (185s elapsed, 3600 total)
+  [19/36] Test019: 200 frames (195s elapsed, 3800 total)
+  [20/36] Test020: 200 frames (204s elapsed, 4000 total)
+  [21/36] Test021: 200 frames (215s elapsed, 4200 total)
+  [22/36] Test022: 200 frames (225s elapsed, 4400 total)
+  [23/36] Test023: 200 frames (235s elapsed, 4600 total)
+  [24/36] Test024: 200 frames (246s elapsed, 4800 total)
+  [25/36] Test025: 200 frames (255s elapsed, 5000 total)
+  [26/36] Test026: 200 frames (265s elapsed, 5200 total)
+  [27/36] Test027: 200 frames (275s elapsed, 5400 total)
+  [28/36] Test028: 200 frames (284s elapsed, 5600 total)
+  [29/36] Test029: 200 frames (293s elapsed, 5800 total)
+  [30/36] Test030: 200 frames (303s elapsed, 6000 total)
+  [31/36] Test031: 200 frames (313s elapsed, 6200 total)
+  [32/36] Test032: 200 frames (323s elapsed, 6400 total)
+  [33/36] Test033: 200 frames (333s elapsed, 6600 total)
+  [34/36] Test034: 200 frames (343s elapsed, 6800 total)
+  [35/36] Test035: 200 frames (352s elapsed, 7000 total)
+  [36/36] Test036: 200 frames (362s elapsed, 7200 total)
+  MOG2 foreground ratio                  AUROC=0.6944 [0.625,0.773] AP=0.7176  px-AUROC=0.9796 px-AP=0.1526
+  Farneback Q75                          AUROC=0.6813 [0.617,0.740] AP=0.7534  px-AUROC=0.9654 px-AP=0.1940
+  Farneback P99                          AUROC=0.7184 [0.644,0.786] AP=0.7787  px-AUROC=0.9654 px-AP=0.1940
+  Linear fusion (v1)                     AUROC=0.6625 [0.600,0.724] AP=0.7167  px-AUROC=0.8631 px-AP=0.3226
+  AVSA motion-only                       AUROC=0.6782 [0.635,0.722] AP=0.7465  px-AUROC=0.9213 px-AP=0.4251
+  AVSA                                   AUROC=0.7398 [0.694,0.787] AP=0.8094  px-AUROC=0.9342 px-AP=0.6165
+  AVSA motion-only (train-calibrated)    AUROC=0.6949 [0.645,0.744] AP=0.7644  px-AUROC=0.9208 px-AP=0.4260
+  AVSA (train-calibrated)                AUROC=0.7467 [0.698,0.796] AP=0.8174  px-AUROC=0.9334 px-AP=0.6165
+  w/o OC-EKD                             AUROC=0.7147 [0.667,0.762] AP=0.7906  px-AUROC=0.9125 px-AP=0.5830
+  w/o MoL reliability                    AUROC=0.7405 [0.694,0.788] AP=0.8088  px-AUROC=0.9342 px-AP=0.6082
+  w/o spatial-peer z                     AUROC=0.7395 [0.694,0.787] AP=0.8090  px-AUROC=0.8829 px-AP=0.5488
+  w/o median-MAD                         AUROC=0.7364 [0.689,0.785] AP=0.8072  px-AUROC=0.9342 px-AP=0.6165
+  w/o directional entropy                AUROC=0.7318 [0.688,0.777] AP=0.7931  px-AUROC=0.9256 px-AP=0.6143
+  w/o semantic prior                     AUROC=0.6782 [0.635,0.722] AP=0.7465  px-AUROC=0.9213 px-AP=0.4251
+  w/o Noisy-OR (linear)                  AUROC=0.6230 [0.555,0.695] AP=0.6668  px-AUROC=0.9342 px-AP=0.6165
+  AVSA-core (no OC-EKD, no MoL)          AUROC=0.7139 [0.666,0.762] AP=0.7886  px-AUROC=0.9127 px-AP=0.5737
+  K=1                                    AUROC=0.7398 [0.694,0.787] AP=0.8094  px-AUROC=0.9342 px-AP=0.6165
+  K=3                                    AUROC=0.7395 [0.694,0.787] AP=0.8091  px-AUROC=0.9342 px-AP=0.6165
+  K=8                                    AUROC=0.7396 [0.694,0.787] AP=0.8092  px-AUROC=0.9342 px-AP=0.6165
+
+=== CUHK Avenue  (stride k=1, 19 methods) ===
+  [calibration] avenue: 16 training clips, 4418 frames, 406s
+  [ 1/21] Test01: 1439 frames (304s elapsed, 1439 total)
+  [ 2/21] Test02: 1211 frames (559s elapsed, 2650 total)
+  [ 3/21] Test03: 923 frames (747s elapsed, 3573 total)
+  [ 4/21] Test04: 947 frames (942s elapsed, 4520 total)
+  [ 5/21] Test05: 1007 frames (1150s elapsed, 5527 total)
+  [ 6/21] Test06: 1283 frames (1429s elapsed, 6810 total)
+  [ 7/21] Test07: 605 frames (1557s elapsed, 7415 total)
+  [ 8/21] Test08: 36 frames (1565s elapsed, 7451 total)
+  [ 9/21] Test09: 1175 frames (1812s elapsed, 8626 total)
+  [10/21] Test10: 841 frames (1991s elapsed, 9467 total)
+  [11/21] Test11: 472 frames (2091s elapsed, 9939 total)
+  [12/21] Test12: 1271 frames (2350s elapsed, 11210 total)
+  [13/21] Test13: 549 frames (2459s elapsed, 11759 total)
+  [14/21] Test14: 507 frames (2568s elapsed, 12266 total)
+  [15/21] Test15: 1001 frames (2781s elapsed, 13267 total)
+  [16/21] Test16: 740 frames (2939s elapsed, 14007 total)
+  [17/21] Test17: 426 frames (3029s elapsed, 14433 total)
+  [18/21] Test18: 294 frames (3092s elapsed, 14727 total)
+  [19/21] Test19: 248 frames (3146s elapsed, 14975 total)
+  [20/21] Test20: 273 frames (3205s elapsed, 15248 total)
+  [21/21] Test21: 76 frames (3221s elapsed, 15324 total)
+  MOG2 foreground ratio                  AUROC=0.7855 [0.675,0.895] AP=0.5594  px-AUROC=0.8889 px-AP=0.2336
+  Farneback Q75                          AUROC=0.7017 [0.610,0.793] AP=0.4923  px-AUROC=0.8649 px-AP=0.2380
+  Farneback P99                          AUROC=0.7547 [0.651,0.853] AP=0.5679  px-AUROC=0.8649 px-AP=0.2380
+  Linear fusion (v1)                     AUROC=0.6964 [0.644,0.751] AP=0.4438  px-AUROC=0.6689 px-AP=0.2187
+  AVSA motion-only                       AUROC=0.7061 [0.649,0.773] AP=0.4299  px-AUROC=0.7670 px-AP=0.2543
+  AVSA                                   AUROC=0.7179 [0.659,0.790] AP=0.4450  px-AUROC=0.7680 px-AP=0.2578
+  AVSA motion-only (train-calibrated)    AUROC=0.7067 [0.648,0.777] AP=0.4286  px-AUROC=0.7684 px-AP=0.2521
+  AVSA (train-calibrated)                AUROC=0.7185 [0.656,0.795] AP=0.4436  px-AUROC=0.7693 px-AP=0.2555
+  w/o OC-EKD                             AUROC=0.6869 [0.622,0.756] AP=0.4139  px-AUROC=0.7479 px-AP=0.2512
+  w/o MoL reliability                    AUROC=0.7251 [0.664,0.801] AP=0.5047  px-AUROC=0.7696 px-AP=0.2611
+  w/o spatial-peer z                     AUROC=0.7162 [0.657,0.783] AP=0.4427  px-AUROC=0.7326 px-AP=0.2430
+  w/o median-MAD                         AUROC=0.7154 [0.650,0.792] AP=0.4458  px-AUROC=0.7678 px-AP=0.2589
+  w/o directional entropy                AUROC=0.6860 [0.626,0.762] AP=0.4165  px-AUROC=0.7159 px-AP=0.2432
+  w/o semantic prior                     AUROC=0.7061 [0.649,0.773] AP=0.4299  px-AUROC=0.7670 px-AP=0.2543
+  w/o Noisy-OR (linear)                  AUROC=0.6870 [0.627,0.748] AP=0.4506  px-AUROC=0.7680 px-AP=0.2578
+  AVSA-core (no OC-EKD, no MoL)          AUROC=0.6926 [0.626,0.762] AP=0.4472  px-AUROC=0.7494 px-AP=0.2535
+  K=1                                    AUROC=0.7183 [0.659,0.790] AP=0.4455  px-AUROC=0.7680 px-AP=0.2578
+  K=3                                    AUROC=0.7183 [0.660,0.790] AP=0.4455  px-AUROC=0.7680 px-AP=0.2579
+  K=8                                    AUROC=0.7181 [0.659,0.790] AP=0.4452  px-AUROC=0.7680 px-AP=0.2578

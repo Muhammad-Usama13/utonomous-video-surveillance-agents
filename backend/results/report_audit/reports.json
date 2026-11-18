@@ -1,0 +1,1668 @@
+[
+ {
+  "dataset": "ped1",
+  "clip": "Test031",
+  "frame": 132,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.062,
+   "flow_kinetic_index": 2.6869,
+   "kinetic_z": 2.7337,
+   "flow_entropy": 0.1766,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9222,
+   "reasoning_notes": [
+    "E_kin=0.91 (g=0.85)",
+    "E_ent=0.18 (g=0.35)",
+    "E_sem=0.84 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.922"
+   ]
+  },
+  "key": "ped1/Test031/132/kinetic_outlier",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:13, surveillance detected 11 persons, 1 vehicle, and a bicycle. A critical kinetic outlier event was identified.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   11
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test005",
+  "frame": 181,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:18",
+   "persons_detected": 12,
+   "vehicles_detected": 2,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 3.3209,
+   "flow_kinetic_index": 1.3337,
+   "kinetic_z": 0.3469,
+   "flow_entropy": 0.2456,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.5806,
+   "reasoning_notes": [
+    "E_kin=0.12 (g=0.85)",
+    "E_ent=0.25 (g=0.35)",
+    "E_sem=0.65 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.581"
+   ]
+  },
+  "key": "ped1/Test005/181/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:18, a high severity anomalous object intrusion event was detected. Surveillance identified 12 persons, 2 vehicles, and a bicycle as part of the intrusion.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   12
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test06",
+  "frame": 218,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 4,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.1187,
+   "flow_kinetic_index": 1.6693,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2884,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1009,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.101"
+   ]
+  },
+  "key": "avenue/Test06/218/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:08, four persons were detected engaged in crowd gathering behavior. The event is classified as a low severity crowd gathering, with no vehicles detected. No sudden motion or dominant direction of movement was observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   4
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test04",
+  "frame": 135,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 6,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.9697,
+   "flow_kinetic_index": 3.3996,
+   "kinetic_z": 0.04,
+   "flow_entropy": 0.1197,
+   "epistemic_reliability": 0.9969,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0526,
+   "reasoning_notes": [
+    "E_kin=0.01 (g=0.85)",
+    "E_ent=0.12 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.053"
+   ]
+  },
+  "key": "avenue/Test04/135/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:05, a crowd gathering event involving 6 persons was detected. The incident is classified with low severity.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   6
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped2",
+  "clip": "Test003",
+  "frame": 131,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 7,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.4636,
+   "flow_kinetic_index": 0.9865,
+   "kinetic_z": 0.4602,
+   "flow_entropy": 0.1432,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6032,
+   "reasoning_notes": [
+    "E_kin=0.15 (g=0.85)",
+    "E_ent=0.14 (g=0.35)",
+    "E_sem=0.69 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.603"
+   ]
+  },
+  "key": "ped2/Test003/131/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:13, a high severity anomalous object intrusion event was detected. Surveillance identified 7 persons, 1 vehicle, and an additional anomalous object classified as a bicycle.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped2",
+  "clip": "Test008",
+  "frame": 124,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 12,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.5622,
+   "flow_kinetic_index": 1.2837,
+   "kinetic_z": 0.2063,
+   "flow_entropy": 0.0526,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6664,
+   "reasoning_notes": [
+    "E_kin=0.07 (g=0.85)",
+    "E_ent=0.05 (g=0.35)",
+    "E_sem=0.85 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.666"
+   ]
+  },
+  "key": "ped2/Test008/124/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "A high severity anomalous object intrusion was detected at 00:00:12. The scene contained 12 persons, 1 vehicle, and an anomalous object identified as a bicycle.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   12
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 141,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.0951,
+   "flow_kinetic_index": 1.3584,
+   "kinetic_z": 0.2667,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0756,
+   "reasoning_notes": [
+    "E_kin=0.09 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.076"
+   ]
+  },
+  "key": "ped1/Test033/141/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:14, a crowd gathering event was detected with a low severity. The system identified 7 persons and no vehicles. No sudden motion was observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 35,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:03",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.5457,
+   "flow_kinetic_index": 1.5095,
+   "kinetic_z": 1.5041,
+   "flow_entropy": 0.2025,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.723,
+   "reasoning_notes": [
+    "E_kin=0.50 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.64 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.723"
+   ]
+  },
+  "key": "ped1/Test036/35/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:03, a high severity anomalous object intrusion was detected. This event involved 9 persons and 1 vehicle, identified as a truck, with sudden motion also observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   9
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 142,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.1881,
+   "flow_kinetic_index": 4.9693,
+   "kinetic_z": 4.0592,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9393,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.79 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.939"
+   ]
+  },
+  "key": "ped1/Test015/142/kinetic_outlier",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:14, a critical kinetic outlier event was detected. The scene included 6 persons, 1 vehicle, and a bicycle. No sudden motion or dominant direction was observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   6
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test034",
+  "frame": 27,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.3724,
+   "flow_kinetic_index": 2.3321,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2702,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0946,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.095"
+   ]
+  },
+  "key": "ped1/Test034/27/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At timestamp 00:00:02, seven persons were detected exhibiting crowd gathering behavior. The classified event is a low severity crowd gathering, with no sudden motion or vehicles observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test008",
+  "frame": 80,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 17,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.8788,
+   "flow_kinetic_index": 1.1935,
+   "kinetic_z": 1.534,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6738,
+   "reasoning_notes": [
+    "E_kin=0.51 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.56 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.674"
+   ]
+  },
+  "key": "ped1/Test008/80/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:08, an anomalous object intrusion was detected. A skateboard was identified, with 17 persons also present. The event is classified as high severity.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   17
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test05",
+  "frame": 797,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:31",
+   "persons_detected": 4,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.1116,
+   "flow_kinetic_index": 2.8757,
+   "kinetic_z": 0.5744,
+   "flow_entropy": 0.0137,
+   "epistemic_reliability": 0.9958,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1661,
+   "reasoning_notes": [
+    "E_kin=0.19 (g=0.85)",
+    "E_ent=0.01 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.166"
+   ]
+  },
+  "key": "avenue/Test05/797/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:31, four persons were detected. A crowd gathering behavior was classified, evaluated with low severity.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   4
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test01",
+  "frame": 394,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 11.016,
+   "flow_kinetic_index": 6.3429,
+   "kinetic_z": 7.1467,
+   "flow_entropy": 0.0379,
+   "epistemic_reliability": 0.9791,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8344,
+   "reasoning_notes": [
+    "E_kin=0.98 (g=0.85)",
+    "E_ent=0.04 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.98",
+    "S_threat=0.834"
+   ]
+  },
+  "key": "avenue/Test01/394/kinetic_outlier",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:15, an event classified as a 'kinetic_outlier' was detected involving 7 persons. This event is assessed with critical severity and has a threat score of 0.8344.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test02",
+  "frame": 125,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.7874,
+   "flow_kinetic_index": 1.6014,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2507,
+   "epistemic_reliability": 0.9979,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0876,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.25 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.088"
+   ]
+  },
+  "key": "avenue/Test02/125/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:05, seven persons were detected. A low severity crowd gathering event was classified, with no vehicles present and no sudden motion observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test09",
+  "frame": 1042,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:41",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 7.9278,
+   "flow_kinetic_index": 5.0774,
+   "kinetic_z": 4.1587,
+   "flow_entropy": 0.2979,
+   "epistemic_reliability": 0.9921,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8595,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.30 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.859"
+   ]
+  },
+  "key": "avenue/Test09/1042/kinetic_outlier",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:41, five persons were detected. A critical kinetic outlier event was classified.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   5
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test07",
+  "frame": 524,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:20",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 4.1656,
+   "flow_kinetic_index": 3.3059,
+   "kinetic_z": 0.5983,
+   "flow_entropy": 0.2359,
+   "epistemic_reliability": 0.9967,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.2373,
+   "reasoning_notes": [
+    "E_kin=0.20 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.237"
+   ]
+  },
+  "key": "avenue/Test07/524/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:20, surveillance detected 7 persons exhibiting a crowd gathering behavior. The classified event is a crowd gathering with low severity.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test07",
+  "frame": 385,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.5747,
+   "flow_kinetic_index": 2.6045,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2757,
+   "epistemic_reliability": 0.9961,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0961,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.096"
+   ]
+  },
+  "key": "avenue/Test07/385/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:15, eight persons were detected. A crowd gathering event was classified with low severity. No vehicles were detected, and sudden motion was not observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   8
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test02",
+  "frame": 565,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:22",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.1197,
+   "flow_kinetic_index": 2.9186,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2119,
+   "epistemic_reliability": 0.9984,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.074,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.21 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.074"
+   ]
+  },
+  "key": "avenue/Test02/565/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:22, a low severity crowd gathering involving nine persons was detected. No vehicles were observed, and there was no sudden motion or dominant direction of movement.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   9
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test12",
+  "frame": 1050,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:42",
+   "persons_detected": 3,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 13.4979,
+   "flow_kinetic_index": 7.6144,
+   "kinetic_z": 10.2424,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9903,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8418,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.842"
+   ]
+  },
+  "key": "avenue/Test12/1050/kinetic_outlier",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:42, three persons were detected. A kinetic outlier event was classified with critical severity.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   3
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test16",
+  "frame": 526,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:21",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.955,
+   "flow_kinetic_index": 3.1567,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.289,
+   "epistemic_reliability": 0.9906,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1002,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.100"
+   ]
+  },
+  "key": "avenue/Test16/526/crowd_gathering",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:21, a low severity crowd gathering event was detected. Eight persons were observed with no vehicles present, and no sudden motion was noted.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   8
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test006",
+  "frame": 198,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:19",
+   "persons_detected": 11,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.2229,
+   "flow_kinetic_index": 1.432,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2037,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "medium",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.421,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.50 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.421"
+   ]
+  },
+  "key": "ped1/Test006/198/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash",
+  "report": "At 00:00:19, 11 persons and 1 vehicle were detected. An anomalous object intrusion event was classified with medium severity, with a bicycle identified as an out-of-distribution object.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   11
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test06",
+  "frame": 218,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 4,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.1187,
+   "flow_kinetic_index": 1.6693,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2884,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1009,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.101"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test06/218/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:08, four individuals were detected, exhibiting a crowd gathering behavior. The overall severity of the incident was classified as low.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   4
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test04",
+  "frame": 135,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 6,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.9697,
+   "flow_kinetic_index": 3.3996,
+   "kinetic_z": 0.04,
+   "flow_entropy": 0.1197,
+   "epistemic_reliability": 0.9969,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0526,
+   "reasoning_notes": [
+    "E_kin=0.01 (g=0.85)",
+    "E_ent=0.12 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.053"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test04/135/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:05, six individuals were detected, exhibiting a behavior classified as crowd gathering. The event's severity was assessed as low with a low threat score.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   6
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped2",
+  "clip": "Test003",
+  "frame": 131,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:13",
+   "persons_detected": 7,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.4636,
+   "flow_kinetic_index": 0.9865,
+   "kinetic_z": 0.4602,
+   "flow_entropy": 0.1432,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6032,
+   "reasoning_notes": [
+    "E_kin=0.15 (g=0.85)",
+    "E_ent=0.14 (g=0.35)",
+    "E_sem=0.69 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.603"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped2/Test003/131/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:13, an anomalous object intrusion occurred, classified as high severity. Seven persons and one vehicle were detected, along with a bicycle.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped2",
+  "clip": "Test008",
+  "frame": 124,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:12",
+   "persons_detected": 12,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 2.5622,
+   "flow_kinetic_index": 1.2837,
+   "kinetic_z": 0.2063,
+   "flow_entropy": 0.0526,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6664,
+   "reasoning_notes": [
+    "E_kin=0.07 (g=0.85)",
+    "E_ent=0.05 (g=0.35)",
+    "E_sem=0.85 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.666"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped2/Test008/124/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:12, surveillance detected one vehicle and twelve persons, along with a bicycle. An anomalous object intrusion behavior was observed, contributing to a high severity rating and a threat score of 0.6664.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   12
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test033",
+  "frame": 141,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.0951,
+   "flow_kinetic_index": 1.3584,
+   "kinetic_z": 0.2667,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0756,
+   "reasoning_notes": [
+    "E_kin=0.09 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.076"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped1/Test033/141/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:14, a crowd gathering was detected involving seven persons. The event was classified as low severity with minimal threat.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test036",
+  "frame": 35,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:03",
+   "persons_detected": 9,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "truck"
+   ],
+   "mean_motion": 2.5457,
+   "flow_kinetic_index": 1.5095,
+   "kinetic_z": 1.5041,
+   "flow_entropy": 0.2025,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": true,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.723,
+   "reasoning_notes": [
+    "E_kin=0.50 (g=0.85)",
+    "E_ent=0.20 (g=0.35)",
+    "E_sem=0.64 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.723"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped1/Test036/35/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:03, an anomalous object intrusion was detected, classified with high severity and a threat score of 0.723. Nine persons and one vehicle, identified as a truck, were present during this event. Sudden motion was observed, contributing to the anomaly.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   9
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test015",
+  "frame": 142,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:14",
+   "persons_detected": 6,
+   "vehicles_detected": 1,
+   "ood_labels": [
+    "bicycle"
+   ],
+   "mean_motion": 5.1881,
+   "flow_kinetic_index": 4.9693,
+   "kinetic_z": 4.0592,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9999,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.9393,
+   "reasoning_notes": [
+    "E_kin=1.00 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.79 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.939"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped1/Test015/142/kinetic_outlier",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:14, a critical kinetic outlier event was detected with six persons and one vehicle. This event registered a high threat score of 0.9393 and was characterized by a mean motion of 5.1881.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   6
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test034",
+  "frame": 27,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:02",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.3724,
+   "flow_kinetic_index": 2.3321,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2702,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0946,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.095"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped1/Test034/27/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:02, seven individuals were detected, exhibiting crowd gathering behavior. The detected activity is classified as low severity with a minimal threat score.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "ped1",
+  "clip": "Test008",
+  "frame": 80,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:08",
+   "persons_detected": 17,
+   "vehicles_detected": 0,
+   "ood_labels": [
+    "skateboard"
+   ],
+   "mean_motion": 3.8788,
+   "flow_kinetic_index": 1.1935,
+   "kinetic_z": 1.534,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 1.0,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "anomalous_object_intrusion"
+   ],
+   "severity": "high",
+   "classified_event": "anomalous_object_intrusion",
+   "threat_score": 0.6738,
+   "reasoning_notes": [
+    "E_kin=0.51 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.56 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.674"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|ped1/Test008/80/anomalous_object_intrusion",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:08, an anomalous object intrusion event was detected with high severity. Seventeen individuals were present when a skateboard was identified, contributing to the classified event.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   17
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test05",
+  "frame": 797,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:31",
+   "persons_detected": 4,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.1116,
+   "flow_kinetic_index": 2.8757,
+   "kinetic_z": 0.5744,
+   "flow_entropy": 0.0137,
+   "epistemic_reliability": 0.9958,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1661,
+   "reasoning_notes": [
+    "E_kin=0.19 (g=0.85)",
+    "E_ent=0.01 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.166"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test05/797/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "A crowd gathering was detected with four persons present. The event was classified as low severity with a low threat score.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   4
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test01",
+  "frame": 394,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 11.016,
+   "flow_kinetic_index": 6.3429,
+   "kinetic_z": 7.1467,
+   "flow_entropy": 0.0379,
+   "epistemic_reliability": 0.9791,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8344,
+   "reasoning_notes": [
+    "E_kin=0.98 (g=0.85)",
+    "E_ent=0.04 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.98",
+    "S_threat=0.834"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test01/394/kinetic_outlier",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:15, seven individuals were detected with a critical severity event classified as a kinetic outlier. This indicates significant kinetic activity, contributing to a high threat score of 0.8344.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test02",
+  "frame": 125,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:05",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 2.7874,
+   "flow_kinetic_index": 1.6014,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2507,
+   "epistemic_reliability": 0.9979,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0876,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.25 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.088"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test02/125/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:05, a crowd gathering event was detected involving seven individuals. The event was classified as low severity with a low threat score.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test09",
+  "frame": 1042,
+  "gt_anomalous": 1,
+  "context": {
+   "timestamp": "00:00:41",
+   "persons_detected": 5,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 7.9278,
+   "flow_kinetic_index": 5.0774,
+   "kinetic_z": 4.1587,
+   "flow_entropy": 0.2979,
+   "epistemic_reliability": 0.9921,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8595,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.30 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.859"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test09/1042/kinetic_outlier",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:41, five persons were detected, exhibiting a kinetic outlier behavior. This event was classified as critical with a high threat score due to significant motion metrics.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   5
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test07",
+  "frame": 524,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:20",
+   "persons_detected": 7,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 4.1656,
+   "flow_kinetic_index": 3.3059,
+   "kinetic_z": 0.5983,
+   "flow_entropy": 0.2359,
+   "epistemic_reliability": 0.9967,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.2373,
+   "reasoning_notes": [
+    "E_kin=0.20 (g=0.85)",
+    "E_ent=0.24 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.237"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test07/524/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "A crowd gathering was detected with seven individuals present. The scene exhibited low severity with no sudden motion or dominant direction.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   7
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test07",
+  "frame": 385,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:15",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.5747,
+   "flow_kinetic_index": 2.6045,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2757,
+   "epistemic_reliability": 0.9961,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.0961,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.27 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.096"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test07/385/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:15, a crowd gathering was detected with eight individuals present. The low severity event registered a flow kinetic index of 2.6045 and a flow entropy of 0.2757.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   8
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test02",
+  "frame": 565,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:22",
+   "persons_detected": 9,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.1197,
+   "flow_kinetic_index": 2.9186,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2119,
+   "epistemic_reliability": 0.9984,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.074,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.21 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.074"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test02/565/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:22, nine individuals were detected in a crowd gathering event with low severity. The surveillance data indicated a mean motion of 3.1197 and a flow kinetic index of 2.9186, with no sudden motion observed.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   9
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test12",
+  "frame": 1050,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:42",
+   "persons_detected": 3,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 13.4979,
+   "flow_kinetic_index": 7.6144,
+   "kinetic_z": 10.2424,
+   "flow_entropy": 0.0,
+   "epistemic_reliability": 0.9903,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "kinetic_outlier"
+   ],
+   "severity": "critical",
+   "classified_event": "kinetic_outlier",
+   "threat_score": 0.8418,
+   "reasoning_notes": [
+    "E_kin=0.99 (g=0.85)",
+    "E_ent=0.00 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.842"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test12/1050/kinetic_outlier",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:42, surveillance detected three persons with significant motion. This activity was classified as a critical kinetic outlier event with a high threat score.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   3
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test16",
+  "frame": 526,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:21",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.955,
+   "flow_kinetic_index": 3.1567,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.289,
+   "epistemic_reliability": 0.9906,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1002,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=0.99",
+    "S_threat=0.100"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test16/526/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:21, a crowd gathering event was detected. Eight persons were observed with an average motion of 3.955, indicating a low severity incident.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   8
+  ],
+  "independent_count_error": false
+ },
+ {
+  "dataset": "avenue",
+  "clip": "Test11",
+  "frame": 438,
+  "gt_anomalous": 0,
+  "context": {
+   "timestamp": "00:00:17",
+   "persons_detected": 8,
+   "vehicles_detected": 0,
+   "ood_labels": [],
+   "mean_motion": 3.1697,
+   "flow_kinetic_index": 2.2296,
+   "kinetic_z": 0.0,
+   "flow_entropy": 0.2868,
+   "epistemic_reliability": 0.9959,
+   "sudden_motion": false,
+   "dominant_direction": "none",
+   "behaviors": [
+    "crowd_gathering"
+   ],
+   "severity": "low",
+   "classified_event": "crowd_gathering",
+   "threat_score": 0.1,
+   "reasoning_notes": [
+    "E_kin=0.00 (g=0.85)",
+    "E_ent=0.29 (g=0.35)",
+    "E_sem=0.00 (g=0.75)",
+    "U_t=1.00",
+    "S_threat=0.100"
+   ]
+  },
+  "key": "gemini-2.5-flash-lite|avenue/Test11/438/crowd_gathering",
+  "model": "gemini-2.5-flash-lite",
+  "report": "At 00:00:17, eight individuals were detected, exhibiting a crowd gathering behavior. The overall threat score was low, indicating minimal concern.",
+  "verifier_pass": true,
+  "violations": [],
+  "stated_person_counts": [
+   8
+  ],
+  "independent_count_error": false
+ }
+]

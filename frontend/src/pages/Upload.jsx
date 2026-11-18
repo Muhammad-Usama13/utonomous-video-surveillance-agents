@@ -219,6 +219,24 @@ export default function Upload() {
             </div>
           </Panel>
 
+          {/* Benchmark clips */}
+          <Panel className="border-dashed border-[var(--border)] bg-[var(--bg-surface)]/50">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <h3 className="text-xs font-bold text-[var(--text-primary)]">No footage at hand?</h3>
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Open any UCSD Ped1, UCSD Ped2 or CUHK Avenue test clip in the live player from the Benchmarks page.
+                </p>
+              </div>
+              <button
+                onClick={() => navigate('/benchmarks')}
+                className="shrink-0 text-xs font-bold text-[var(--accent)] hover:underline"
+              >
+                Go to Benchmarks →
+              </button>
+            </div>
+          </Panel>
+
           {/* Real-Time Processing Status Panel */}
           {status !== 'idle' && (
             <Panel className="border-[var(--accent)]/30 bg-[var(--bg-card)]">

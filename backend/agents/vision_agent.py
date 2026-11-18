@@ -47,10 +47,12 @@ else:
     DEVICE = "cpu"
     print("[GPU] CUDA not available — running on CPU")
 
-# COCO class IDs we care about
-PERSON_ID   = 0
-VEHICLE_IDS = {2, 3, 5, 7}   # car, motorcycle, bus, truck
-OBJECT_IDS  = {24, 26, 28}   # backpack, handbag, suitcase
+# COCO class IDs relevant to pedestrian & urban surveillance
+PERSON_ID = 0
+VEHICLE_IDS = {1, 2, 3, 5, 7}          # bicycle, car, motorcycle, bus, truck
+MICRO_MOBILITY_IDS = {1, 3, 36}         # bicycle, motorcycle, skateboard
+OOD_PEDESTRIAN_ZONE_IDS = VEHICLE_IDS | MICRO_MOBILITY_IDS
+OBJECT_IDS = {24, 26, 28}               # backpack, handbag, suitcase
 
 
 @dataclass
@@ -69,6 +71,10 @@ class VisionResult:
     detections: List[Detection] = field(default_factory=list)
     person_count: int = 0
     vehicle_count: int = 0
+    ood_object_count: int = 0
+    max_ood_confidence: float = 0.0
+    ood_detections: List[Detection] = field(default_factory=list)
+    frame_shape: tuple = (0, 0)
     annotated_frame: Any = None   # np.ndarray | None
 
     @property
@@ -87,11 +93,22 @@ class VisionAgent:
       yolov8x.pt  — slowest,  best accuracy    (~15 FPS on RTX 3080)
     """
 
-    def __init__(self, model_size: str = "yolov8m.pt"):
+    def __init__(
+        self,
+        model_size: str = "yolov8m.pt",
+        conf_threshold: Optional[float] = None,
+        imgsz: int = 640,
+    ):
         self.model_size = model_size
         self.device     = DEVICE
         # RTX 30xx/40xx support FP16 natively via Tensor Cores
         self.use_fp16   = (DEVICE == "cuda")
+        self.conf_threshold = (
+            float(conf_threshold)
+            if conf_threshold is not None
+            else float(settings.CONFIDENCE_THRESHOLD)
+        )
+        self.imgsz      = int(imgsz)
         self.model      = None
         self._load_model()
 
@@ -119,18 +136,19 @@ class VisionAgent:
 
     # ── Public API ────────────────────────────────────────────────────────
 
-    def detect(self, frame: np.ndarray, frame_idx: int = 0) -> VisionResult:
+    def detect(self, frame: np.ndarray, frame_idx: int = 0, annotate: bool = True) -> VisionResult:
         """Run GPU-accelerated detection on a single BGR frame."""
+        h, w = frame.shape[:2]
         if self.model is None:
-            return self._stub_detect(frame, frame_idx)
+            return self._stub_detect(frame, frame_idx, annotate=annotate)
 
         results = self.model(
             frame,
-            conf=settings.CONFIDENCE_THRESHOLD,
+            conf=self.conf_threshold,
             device=self.device,
             half=self.use_fp16,    # FP16 inference on RTX Tensor Cores
             verbose=False,
-            imgsz=640,             # standard YOLO input size
+            imgsz=self.imgsz,
         )[0]
 
         detections: List[Detection] = []
@@ -138,6 +156,10 @@ class VisionAgent:
             cls_id      = int(box.cls[0])
             conf        = float(box.conf[0])
             x1, y1, x2, y2 = map(int, box.xyxy[0].tolist())
+            x1, y1 = max(0, x1), max(0, y1)
+            x2, y2 = min(w, x2), min(h, y2)
+            if x2 <= x1 or y2 <= y1:
+                continue
             label       = results.names[cls_id]
             detections.append(Detection(
                 label=label,
@@ -148,13 +170,22 @@ class VisionAgent:
                 area=(x2 - x1) * (y2 - y1),
             ))
 
-        annotated = self.annotate_frame(frame.copy(), detections, is_anomaly=False)
+        ood_dets = [d for d in detections if d.class_id in OOD_PEDESTRIAN_ZONE_IDS]
+        annotated = (
+            self.annotate_frame(frame.copy(), detections, is_anomaly=False)
+            if annotate
+            else None
+        )
 
         return VisionResult(
             frame_idx=frame_idx,
             detections=detections,
             person_count=sum(1 for d in detections if d.class_id == PERSON_ID),
             vehicle_count=sum(1 for d in detections if d.class_id in VEHICLE_IDS),
+            ood_object_count=len(ood_dets),
+            max_ood_confidence=round(max((d.confidence for d in ood_dets), default=0.0), 4),
+            ood_detections=ood_dets,
+            frame_shape=(h, w),
             annotated_frame=annotated,
         )
 
@@ -259,9 +290,13 @@ class VisionAgent:
     def _draw_boxes(self, frame: np.ndarray, detections: List[Detection]) -> np.ndarray:
         return self.annotate_frame(frame, detections, is_anomaly=False)
 
-    def _stub_detect(self, frame: np.ndarray, frame_idx: int) -> VisionResult:
-        annotated = self.annotate_frame(frame.copy(), [], is_anomaly=False)
-        return VisionResult(frame_idx=frame_idx, annotated_frame=annotated)
+    def _stub_detect(self, frame: np.ndarray, frame_idx: int, annotate: bool = True) -> VisionResult:
+        annotated = self.annotate_frame(frame.copy(), [], is_anomaly=False) if annotate else None
+        return VisionResult(
+            frame_idx=frame_idx,
+            frame_shape=frame.shape[:2],
+            annotated_frame=annotated,
+        )
 
     # ── Diagnostics ───────────────────────────────────────────────────────
 

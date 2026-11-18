@@ -14,11 +14,28 @@ class Settings(BaseSettings):
     PORT: int = 8000
     DEBUG: bool = True
 
-    # Processing
+    # Processing & Hyperparameters
     FRAME_SKIP: int = 3                  # GPU can handle every 3rd frame easily
     CONFIDENCE_THRESHOLD: float = 0.5
     ANOMALY_THRESHOLD: float = 0.65
     MAX_VIDEO_DURATION: int = 3600
+
+    # Mathematical Formulation Hyperparameters
+    EPSILON_MOTION_THRESHOLD: float = 0.5   # px motion cutoff for valid set V_t
+    BASELINE_CALIB_FRAMES: int = 20         # initial calibration window T_calib
+    SUSTAIN_PERSISTENCE_FRAMES: int = 5     # hysteresis persistence threshold tau_k
+    ENABLE_ONLINE_ADAPTATION: bool = True   # outlier-gated Huber-EMA baseline update
+    BASELINE_EMA_GAMMA: float = 0.05        # adaptation learning rate gamma
+    ENABLE_OC_EKD: bool = True              # Object-Conditioned Epistemic-Weighted Kinetic Decomp.
+    ENABLE_ROBUST_MAD: bool = True          # Median + Normalized MAD calibration (50% breakdown)
+    ENABLE_SPATIAL_PEER: bool = True        # Intra-frame Spatial-Peer kinetic outlier Z-score
+    FUSION_MODE: str = "noisy_or"           # "noisy_or" (AVSA v2) | "linear" (AVSA v1)
+    FLOW_MAX_WIDTH: int = 640               # Aspect-preserving max width for SEA-RAFT inference
+
+    # Canonical Threat Scoring Weights (used in linear ablation; Noisy-OR uses gamma priors)
+    THREAT_WEIGHT_PERSON: float = 0.3       # w_p
+    THREAT_WEIGHT_MOTION: float = 0.5       # w_m
+    THREAT_WEIGHT_UNCERTAINTY: float = 0.2  # w_u
 
     # GPU / Model
     YOLO_MODEL: str = "yolov8m.pt"       # n / s / m / l / x

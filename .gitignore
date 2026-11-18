@@ -1,30 +1,43 @@
 # Python
 __pycache__/
 *.pyc
-*.pyo
 venv/
 *.egg-info/
 
-# Environment
+# Secrets and local state
 .env
 *.db
 
-# Uploads / outputs (don't commit video files)
+# Datasets and model weights are downloaded, never committed
+backend/data/
+backend/*.pt
+backend/sea_raft/models/*.pth
+
+# Runtime files
 backend/uploads/
 backend/outputs/
-Paper/
-# SEA-RAFT weights (too large for GitHub)
-backend/sea_raft/models/*.pth
-~/.cache/sea_raft/
+
+# Language-model call cache (reports.json holds the same content)
+backend/results/report_audit/gemini_reports.jsonl
+
+# LaTeX build files
+paper/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
 
 # Node
 frontend/node_modules/
 frontend/dist/
 
-# IDE
+# Local archive of superseded material
+_archive/
+
+# IDE / OS
 .vscode/
 .idea/
-
-# OS
 .DS_Store
 Thumbs.db
+.claude/

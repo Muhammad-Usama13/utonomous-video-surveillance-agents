@@ -42,6 +42,15 @@ export const api = {
   },
   getIncident:  (id) => req(`/incidents/${id}`),
 
+  getBenchmarks:         ()             => req('/benchmarks'),
+  getBenchmarkClip:      (ds, clip)     => req(`/benchmarks/${ds}/clips/${clip}`),
+  verifyBenchmark:       (ds)           => req(`/benchmarks/${ds}/verify`),
+  rerunBenchmarkClip:    (ds, clip)     => req(`/benchmarks/${ds}/clips/${clip}/rerun`, { method: 'POST' }),
+  getBenchmarkJob:       (jobId)        => req(`/benchmarks/jobs/${jobId}`),
+  openBenchmarkClipLive: (ds, clip)     => req(`/benchmarks/${ds}/clips/${clip}/live`, { method: 'POST' }),
+  getBenchmarkReports:   ()             => req('/benchmarks/reports'),
+  getGpuInfo: () => req('/gpu-info'),
+
   health: () => req('/health').catch(() => ({ status: 'offline' })),
 }
 

@@ -1,359 +1,123 @@
-<div align="center">
-
 # AVSA: Autonomous Video Surveillance Agents
-### Edge-to-Cloud Multi-Agent AI Framework for Behavioral Anomaly Detection & Forensic Reporting
 
-<p align="center">
-  <strong>A production-grade, multi-agent AI surveillance system combining real-time object tracking, deep optical flow, adaptive statistical baselining, and multimodal foundation models.</strong>
-</p>
+AVSA is a training-free video anomaly detection system built from six cooperating agents. A YOLOv8 detector and SEA-RAFT optical flow run on every processed frame; their outputs are turned into a bounded threat score by robust motion statistics and Noisy-OR fusion; and only when an alert is confirmed does a language model write an incident report, which a rule-based verifier checks against the telemetry.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-2.x%20%2B%20CUDA-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-0.111-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-18%20%2B%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/YOLOv8m-FP16%20TensorRT-FF6600?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SEA--RAFT-ECCV%202024-00e5ff?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-Flash%20Multimodal-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IEEE%20Format-Manuscript%20Included-00629B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square"/>
-</p>
+This repository contains the system (FastAPI backend, React dashboard), the benchmark code and every result file. The accompanying manuscript is not included.
 
-[System Architecture](#system-architecture) • [Key Capabilities](#key-capabilities) • [Quick Start](#quick-start) • [UI/UX & Themes](#uiux--themes) • [API Reference](#api-reference) • [IEEE Manuscript & Evaluation](#ieee-manuscript--benchmarks)
+## Where the results come from
 
-</div>
+| Result | Produced by | Stored in |
+|---|---|---|
+| Frame-level and pixel-wise results, ablation, alerts, latency | `backend/scripts/run_benchmarks.py` | `backend/results/benchmarks/`, `backend/results/scores/` |
+| Degraded-image study | `run_benchmarks.py --perturb ...` | `backend/results/robustness/` |
+| Incident-report audit | `backend/scripts/run_report_audit.py` | `backend/results/report_audit/` |
+| Summary tables | `backend/scripts/make_tables.py` | `backend/results/RESULTS.md` |
 
----
+No result is typed by hand. The full results are in [backend/results/RESULTS.md](backend/results/RESULTS.md).
 
-## Overview
+## Benchmarks
 
-**AVSA (Autonomous Video Surveillance Agents)** is an end-to-end, multi-agent artificial intelligence platform designed for municipal, enterprise, and campus security environments. Unlike monolithic black-box neural networks, AVSA decomposes the video analytics pipeline into **six decoupled, collaborative micro-agents**:
+| Dataset | Split used | Ground truth |
+|---|---|---|
+| UCSD Ped1 | all 36 test clips | frame intervals from `UCSDped1.m`; pixel masks for the 10 clips that ship them |
+| UCSD Ped2 | all 12 test clips | frame intervals from `UCSDped2.m`; pixel masks for all clips |
+| CUHK Avenue | all 21 test videos | per-frame masks from `testing_label_mask/*.mat` |
 
-1. **Vision Agent**: GPU-accelerated spatial perception via **YOLOv8m** with FP16 inference, outputting real-time bounding boxes (**Green for routine activity**, **Red for confirmed threats**).
-2. **Motion Agent**: Dense flow tracking using Princeton's **SEA-RAFT** (ECCV 2024), computing 75th-percentile non-zero motion velocity and directional dispersion.
-3. **Behavior Agent**: Dynamically learns an per-video statistical baseline ($\mu, \sigma$) during initial calibration and applies independent **sustained counters** to prevent transient false alarms.
-4. **Reasoning Agent**: Multi-criteria weighted threat evaluation with temporal deduplication gating to suppress redundant notifications.
-5. **Report Agent**: Synthesizes structured forensic telemetry into legally defensible, human-readable natural language narratives via **Google Gemini Flash**.
-6. **Alert Agent**: Dispatches sub-second WebSocket state pushes, interactive dashboard telemetry, and optional SMTP security dispatches.
+How to read the results:
 
----
+- The system's hyperparameters were set while developing on UCSD Ped2 and on one CUHK Avenue video (test video 03). UCSD Ped1 and the other 20 Avenue videos were first run after the configuration was frozen, so they are the held-out evidence.
+- "AVSA" uses a list of object classes that do not belong in a pedestrian zone (bicycle, car, motorcycle, bus, truck, skateboard). That list is prior knowledge about the scene. The "AVSA, motion only" rows show what the system does without it.
+- Published learned detectors score higher than AVSA on these benchmarks. `RESULTS.md` also reports the ablations in which a component did not help.
 
-## Key Capabilities
-
-### 1. Dual Bounding Box Protocol (Normal vs. Abnormal)
-* **🟢 Green Bounding Box (`[NORMAL] <Class> <Conf>%`)**: Identifies routine pedestrian walking pace, standard density, and stationary vehicles.
-* **🔴 Red Bounding Box (`[ABNORMAL ALERT] <Event> <Conf>%`)**: Triggered when multi-agent reasoning confirms an incident (e.g., panic scattering, physical aggression, overcrowding, or suspicious loitering), complete with top-left tactical HUD banners.
-* **Dual-Stream Playback**: Viewers can toggle live on the frontend between:
-  - `🎯 YOLO Detection Boxes`: Watch video playback with live bounding boxes rendered frame-by-frame.
-  - `📹 Raw Feed`: Inspect pristine original camera feed.
-
-### 2. Intuitive Optical Flow Velocity Speedometer
-To eliminate confusion for non-technical security personnel, deep optical flow tensor fields are translated into an actionable 3-zone activity speedometer:
-* **Zone 1: Calm Motion (< 4.0 px/frame)** — Normal walking pace; bounding boxes remain green.
-* **Zone 2: Active Gathering (4.0 – 8.0 px/frame)** — Clustering, rapid walking, or heightened activity.
-* **Zone 3: Sudden Surge (> 8.0 px/frame)** — High velocity running, emergency scattering, or physical altercations; triggers red anomaly bounding boxes.
-* **Interactive Guide**: Accessible via the header "Bounding Box & Motion Guide" button for onboarding operators.
-
-### 3. Redesigned Unified 3-Column Surveillance Station
-* **Left Column (Surveillance Player)**: Full H.264 streaming player with dual-stream selector, scrub timeline with severity-coded anomaly pips, and real-time optical flow gauge.
-* **Center Column (Forensic Box Inspector)**: Displays the active anomaly's high-contrast red bounding box snapshot, threat classification, and Gemini forensic explanation. Includes an **Expand ↗** high-res modal.
-* **Right Column (Timeline Feed)**: Filterable chronological anomalies with live red-box thumbnail badges and one-click video seek.
-
-### 4. World-Class Dark & Light Themes
-* **Obsidian Dark Mode**: Deep midnight slate (`#0b0f19`) and rich cards (`#131b2e`) with hairline borders (`#1f2a42`), soft sky blue accents (`#38bdf8`), and zero distracting scanlines or jitter animations.
-* **Pristine Light Mode**: Clean Apple/Stripe-inspired pearl slate (`#f8fafc`) with pure white elevated surfaces (`#ffffff`).
-* **Theme Persistence**: Toggled via the sidebar sun/moon button and persisted in `localStorage`.
-
----
-
-## System Architecture
+## Repository layout
 
 ```
-┌────────────────────────────────────────────────────────────────────────┐
-│                          VIDEO INGESTION LAYER                         │
-│    File Upload (MP4/AVI/MOV/MKV/WebM) ──► FFmpeg H.264 Dual Transcode  │
-└────────────────────────────────────┬───────────────────────────────────┘
-                                     │ Frame extraction (FRAME_SKIP=3)
-                                     ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                     PARALLEL GPU INFERENCE LAYER                       │
-│                                                                        │
-│   ┌───────────────────────────┐      ┌──────────────────────────────┐  │
-│   │       Vision Agent        │      │         Motion Agent         │  │
-│   │    YOLOv8m · CUDA FP16    │      │    SEA-RAFT · CUDA FP32      │  │
-│   │                           │      │                              │  │
-│   │  • Object localization    │      │  • Dense velocity vectors    │  │
-│   │  • Class confidence       │      │  • Non-zero p75 magnitude    │  │
-│   │  • Green/Red bounding box │      │  • Directional divergence    │  │
-│   └─────────────┬─────────────┘      └──────────────┬───────────────┘  │
-└─────────────────┼───────────────────────────────────┼──────────────────┘
-                  └─────────────────┬─────────────────┘
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                       BEHAVIOR REASONING LAYER                         │
-│                                                                        │
-│   ┌────────────────────────────────────────────────────────────────┐   │
-│   │                        Behavior Agent                          │   │
-│   │  • Adaptive baseline learning (initial 20 frames: μ, σ)        │   │
-│   │  • Dynamic multi-anomaly rule evaluation                       │   │
-│   │  • Sustained frame counter (K=5 frames debouncing)             │   │
-│   └───────────────────────────────┬────────────────────────────────┘   │
-│                                   ▼                                    │
-│   ┌────────────────────────────────────────────────────────────────┐   │
-│   │                        Reasoning Agent                         │   │
-│   │  • Weighted multi-factor confidence scoring                    │   │
-│   │  • Temporal deduplication window                               │   │
-│   │  • should_report gating decision                               │   │
-│   └───────────────────────────────┬────────────────────────────────┘   │
-└───────────────────────────────────┼────────────────────────────────────┘
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                       REPORTING & DISPATCH LAYER                       │
-│                                                                        │
-│   ┌───────────────────────────────┐  ┌─────────────────────────────┐   │
-│   │         Report Agent          │  │         Alert Agent         │   │
-│   │      Google Gemini Flash      │  │  WebSocket broadcast (sub-s)│   │
-│   │  Auditable incident narrative │  │  SMTP Email notifications   │   │
-│   └───────────────┬───────────────┘  └──────────────┬──────────────┘   │
-└───────────────────┼─────────────────────────────────┼──────────────────┘
-                    ▼                                 ▼
-          ┌───────────────────────────────────────────────────┐
-          │            Async SQLite / PostgreSQL DB           │
-          │     Incidents · Annotated Frames · Sessions       │
-          └───────────────────────────────────────────────────┘
+backend/
+  agents/         vision, motion, behaviour, reasoning, report and alert agents
+  core/           settings, database, live video pipeline
+  api/            benchmark results API used by the dashboard
+  evaluation/     dataset loaders, metrics, method and ablation definitions
+  scripts/        download_datasets.sh, run_benchmarks.py, run_report_audit.py,
+                  export_qualitative.py, make_tables.py
+  tests/          unit and integration tests
+  results/        result files behind every reported number
+  sea_raft/       SEA-RAFT (Princeton VL), included as a git submodule
+  main.py         FastAPI application
+frontend/         React dashboard (upload, live player, incidents, benchmarks)
 ```
 
----
+## Setup
 
-## Tech Stack
+Requirements: Linux, Python 3.12, Node 18+, an NVIDIA GPU with 6 GB of memory, `ffmpeg`.
 
-### Deep Learning & Backend
-* **Python 3.10 – 3.12** with native async/await
-* **FastAPI 0.111** + **Uvicorn**: High-concurrency async REST and WebSocket endpoints
-* **Ultralytics YOLOv8m**: Spatial object detection running in Tensor Core FP16
-* **SEA-RAFT (ECCV 2024 Oral)**: State-of-the-art optical flow with dynamic module registration
-* **Google Gemini 1.5 / 2.5 Flash**: Multimodal forensic narrative synthesis
-* **FFmpeg**: Hardware-accelerated browser transcoding with faststart `moov` atom placement
-* **SQLAlchemy + aiosqlite**: Asynchronous ORM persistence
-
-### Frontend Dashboard
-* **React 18** + **Vite 5**: Optimized single-page application
-* **Tailwind CSS**: Custom HSL-tailored dark and light design system
-* **Recharts**: Responsive threat distributions and category bar metrics
-* **React Router v6**: Modular client-side routing
-
----
-
-## Quick Start
-
-### 1. Prerequisites
-* **Operating System**: Linux (Ubuntu 20.04/22.04/24.04 recommended) or Windows with WSL2
-* **NVIDIA GPU**: RTX 2060 or higher with 6GB+ VRAM (tested on RTX 4050 Laptop GPU)
-* **System Packages**: `git`, `ffmpeg`, `curl`, `python3-venv`, `nodejs` (v18+)
-
-### 2. Automated One-Command Setup
-Run the automated environment preparation script:
 ```bash
-chmod +x setup_gpu.sh
-./setup_gpu.sh
-```
-This script automatically:
-* Verifies NVIDIA driver and CUDA availability.
-* Sets up the virtual environment (`backend/venv`).
-* Installs PyTorch with CUDA 12 support.
-* Clones SEA-RAFT and downloads pre-trained model weights.
-* Installs backend and frontend dependencies.
-
-### 3. Manual Installation
-
-#### Backend
-```bash
-cd backend
-python3 -m venv venv
-source venv/bin/activate
-
-# 1. Install PyTorch with CUDA 12.1
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
-
-# 2. Install dependencies
+git clone --recurse-submodules https://github.com/Muhammad-Usama13/autonomous-video-surveillance-agents.git
+cd autonomous-video-surveillance-agents/backend
+python -m venv venv && source venv/bin/activate
+# install the PyTorch build that matches your CUDA runtime first (https://pytorch.org), then:
 pip install -r requirements.txt
-
-# 3. Clone SEA-RAFT (if not already present)
-git clone --depth=1 https://github.com/princeton-vl/SEA-RAFT.git sea_raft
-
-# 4. Download SEA-RAFT Tartan weights into ~/.cache/sea_raft/ and sea_raft/models/
-mkdir -p ~/.cache/sea_raft sea_raft/models
-# Download Tartan-C-T-TSKH-spring540x960-M.pth from Princeton SEA-RAFT release
-
-# 5. Configure environment variables
-cp .env.example .env
-# Edit .env and insert your free GEMINI_API_KEY from Google AI Studio:
-# GEMINI_API_KEY="AIzaSy..."
-
-# 6. Launch Backend Server
-PYTHONPATH=$PWD python main.py
+cp .env.example .env        # optional: add GEMINI_API_KEY for language-model reports
 ```
-* Backend API: `http://localhost:8000`
-* Swagger Interactive Docs: `http://localhost:8000/docs`
 
-#### Frontend
+YOLOv8m and SEA-RAFT-M weights are downloaded on first use.
+
+## Running the system
+
 ```bash
-cd frontend
-npm install
-npm run dev
+# terminal 1
+cd backend && source venv/bin/activate && python main.py      # API on :8000
+
+# terminal 2
+cd frontend && npm install && npm run dev                     # dashboard on :5173
 ```
-* Web Dashboard: `http://localhost:5173`
 
----
+In the dashboard:
 
-## UI/UX & Themes
+- **Upload Video** analyses your own footage and opens the live player with detections, alerts and reports.
+- **Benchmarks** shows every published result, read from `backend/results/`. For any test clip you can plot the per-frame score against the official ground truth, **re-run the models on that clip** and compare with the published scores, **recompute the metrics** from the stored scores, and open the clip in the live player.
+- **Incidents** and **Archive** list past alerts and sessions.
 
-| Feature | Dark Mode | Light Mode |
-|---|---|---|
-| **Base Surface** | `#0b0f19` (Obsidian Midnight) | `#f8fafc` (Clean Pearl Slate) |
-| **Panel Surface** | `#131b2e` (Rich Slate Card) | `#ffffff` (Elevated Pure White) |
-| **Border Tone** | `#1f2a42` (Hairline Slate) | `#e2e8f0` (Subtle Edge) |
-| **Normal Status** | `#22c55e` (Emerald Green) | `#16a34a` (Forest Green) |
-| **Alert Status** | `#ef4444` (Surveillance Crimson) | `#dc2626` (Pure Red) |
-| **Typography** | Plus Jakarta Sans + JetBrains Mono | Plus Jakarta Sans + JetBrains Mono |
+Without a Gemini key, reports are produced from a fixed template.
 
----
+## Reproducing the results
 
-## API Reference
+```bash
+cd backend && source venv/bin/activate
+bash scripts/download_datasets.sh                 # about 1.6 GB from the dataset authors' pages
 
-### Core Endpoints
+python -m unittest discover -s tests              # unit and integration tests
 
-| Method | Route | Description |
-|---|---|---|
-| `POST` | `/api/upload` | Ingest video file, initiate async transcoding and multi-agent pipeline |
-| `GET` | `/api/sessions` | Retrieve all past surveillance sessions with processing state |
-| `GET` | `/api/sessions/{id}` | Status, frame counts, and metadata for a specific session |
-| `GET` | `/api/sessions/{id}/video-info` | Video streaming URL, annotated stream availability, timeline, and forensic summary |
-| `DELETE` | `/api/sessions/{id}` | Purge session, uploaded files, and database records |
-| `GET` | `/api/incidents` | Query detected behavioral anomalies (filterable by `session_id`, `severity`) |
-| `GET` | `/api/incidents/{id}` | Inspect single incident forensics and frame path |
-| `GET` | `/api/video/{session_id}` | HTML5 Range-request video stream (`?annotated=true` for live YOLO boxes) |
-| `GET` | `/api/gpu-info` | Telemetry endpoint reporting CUDA device name, VRAM, and model precisions |
-| `GET` | `/health` | Liveness healthcheck |
+python scripts/run_benchmarks.py --datasets ped2 ped1 avenue          # main results and ablations
+python scripts/run_benchmarks.py --datasets ped2 ped1 avenue --stride 3 --no-ablations
+for p in gaussian_noise_s10 gaussian_noise_s25 low_light_035 camera_jitter_3px; do
+  python scripts/run_benchmarks.py --datasets ped2 --perturb $p \
+    --only "Farneback P99" "AVSA motion-only" "AVSA" "w/o MoL reliability"
+done
+python scripts/run_report_audit.py                # needs GEMINI_API_KEY; sends text telemetry only
+python scripts/export_qualitative.py
+python scripts/make_tables.py                     # rewrites results/RESULTS.md
+```
 
-### WebSocket Real-Time Stream
+On an RTX 4050 laptop GPU the main benchmark run takes roughly two hours, most of it on CUHK Avenue. Scores can differ in the third decimal place between GPUs because the detector runs in half precision.
 
-Connect to `/ws/{session_id}` for live event streaming:
-```jsonc
-// Real-time analysis progress
-{ "type": "progress", "data": { "processed": 120, "total": 450, "incidents": 2, "progress_pct": 26.7 } }
+## Limitations
 
-// Confirmed threat alert
-{ 
-  "type": "incident", 
-  "data": { 
-    "event_type": "crowd_panic", 
-    "severity": "critical", 
-    "timestamp": "00:00:53", 
-    "confidence": 0.84, 
-    "description": "Rapid outward dispersion detected exceeding 3σ baseline velocity." 
-  } 
+- Evaluated on three single-scene pedestrian benchmarks. No multi-scene dataset (ShanghaiTech, UBnormal) and no violence dataset has been run.
+- The rule-based report verifier checks timestamps, digit person counts, a fixed list of hazard words and the event name. It does not check directions, severity words, or counts written as words; the report audit in `RESULTS.md` measures these gaps.
+- The live pipeline processes every third frame by default; benchmark numbers are reported for every frame and, separately, for every third frame.
+- The system is decision support. It does not blur faces or anonymise footage; deployments must handle privacy separately.
+
+## Third-party components
+
+SEA-RAFT (Wang, Lipson, Deng, ECCV 2024) is included as a submodule under its own licence. YOLOv8 is used through the Ultralytics package (AGPL-3.0). UCSD Ped1/Ped2 and CUHK Avenue are downloaded from their authors and are not redistributed here.
+
+## Citation
+
+```bibtex
+@article{usama2026avsa,
+  title  = {AVSA: A Training-Free Multi-Agent Pipeline for Video Anomaly Detection with Rule-Checked Incident Reports},
+  author = {Usama, Muhammad},
+  year   = {2026},
+  note   = {Manuscript in preparation}
 }
 ```
-
----
-
-## Detected Anomaly Classifications
-
-| Anomaly Class | Severity | Quantitative Trigger Condition |
-|---|---|---|
-| `crowd_panic` | 🔴 **Critical** | $\ge 4$ persons + motion magnitude $> \mu + 3\sigma$ + sudden acceleration spike |
-| `fight_or_aggression` | 🟠 **High** | Sudden velocity spike + peak magnitude $> \mu + 3\sigma$ + $\ge 2$ interacting persons |
-| `overcrowding` | 🟡 **Medium** | $\ge 10$ persons sustained for $K=5$ consecutive analyzed frames |
-| `crowd_gathering` | 🟡 **Medium** | $4 \le \text{persons} \le 9$ with low velocity ($\le \mu + 0.3\sigma$) sustained for $K=5$ frames |
-| `suspicious_loitering` | 🟢 **Low** | Single stationary subject ($< 0.8\mu$ motion) sustained over 40 frames |
-
----
-
-## IEEE Manuscript & Benchmarks
-
-This repository includes a publication-ready **two-column IEEE LaTeX manuscript** and automated benchmarking suite located in `paper/`:
-
-### Manuscript Details
-* **File**: `paper/paper.tex`
-* **Target Venues**: IEEE Transactions on Information Forensics and Security (TIFS), IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), or IEEE AVSS.
-* **Submission Guide**: [paper/IEEE_SUBMISSION_GUIDE.md](file:///home/muhammad-usama/Desktop/PRojects/autonomous-video-surveillance-agents/paper/IEEE_SUBMISSION_GUIDE.md)
-
-### Compiling LaTeX Paper
-```bash
-cd paper
-pdflatex paper.tex
-bibtex paper
-pdflatex paper.tex
-pdflatex paper.tex
-```
-
-### Reproducible Benchmarking Suite
-To evaluate pipeline throughput, latency, and ablation metrics:
-```bash
-cd backend
-source venv/bin/activate
-python benchmark_evaluation.py
-```
-This generates comparative performance tables (YOLOv8m FP16 vs SEA-RAFT vs Farneback baseline) and sustains counter ablation matrices.
-
----
-
-## Project Structure
-
-```
-autonomous-video-surveillance-agents/
-├── backend/
-│   ├── agents/
-│   │   ├── vision_agent.py        # YOLOv8m (FP16) · Green/Red surveillance bounding boxes
-│   │   ├── motion_agent.py        # SEA-RAFT (ECCV 2024) · Non-zero p75 flow velocity
-│   │   ├── behavior_agent.py      # Adaptive baseline (μ, σ) · Sustained counters (K=5)
-│   │   ├── reasoning_agent.py     # Multi-criteria scoring · Deduplication gating
-│   │   ├── report_agent.py        # Gemini Flash · Natural language forensic reports
-│   │   └── alert_agent.py         # Sub-second WebSocket dispatch & rate-limited SMTP
-│   ├── core/
-│   │   ├── config.py              # Pydantic Settings · .env management
-│   │   ├── database.py            # Async SQLAlchemy + SQLite ORM
-│   │   ├── pipeline.py            # Multi-agent orchestrator & companion annotated video encoder
-│   │   └── schemas.py             # Pydantic DTO models
-│   ├── sea_raft/                  # Cloned SEA-RAFT architecture & model weights
-│   ├── benchmark_evaluation.py    # IEEE benchmark evaluation suite
-│   ├── main.py                    # FastAPI server & streaming endpoints
-│   └── requirements.txt
-├── frontend/
-│   ├── src/
-│   │   ├── context/
-│   │   │   └── ThemeContext.jsx   # Dark / Light theme provider with persistence
-│   │   ├── components/
-│   │   │   ├── IncidentCard.jsx   # Anomaly card with red-box thumbnail badge
-│   │   │   ├── MotionActivityGauge.jsx # 3-Zone optical flow speedometer
-│   │   │   ├── MotionGuideModal.jsx    # Plain-English guide for colors & velocity
-│   │   │   ├── Sidebar.jsx        # Navigation & theme toggle
-│   │   │   └── UI.jsx             # Reusable design system tokens
-│   │   ├── pages/
-│   │   │   ├── Dashboard.jsx      # Telemetry overview & threat distribution charts
-│   │   │   ├── Incidents.jsx      # Filterable incident alert log
-│   │   │   ├── Sessions.jsx       # Video session management
-│   │   │   ├── Upload.jsx         # Video upload & real-time inference tracker
-│   │   │   └── VideoPlayer.jsx    # 3-column unified surveillance dashboard
-│   │   ├── utils/
-│   │   │   └── api.js             # API client & robust frame URL resolver
-│   │   └── index.css              # Custom HSL design tokens (Obsidian Dark / Pearl Light)
-│   └── vite.config.js
-├── paper/
-│   ├── paper.tex                  # Formal two-column IEEE LaTeX manuscript
-│   ├── references.bib             # BibTeX citations (YOLOv8, SEA-RAFT, UCF-Crime, etc.)
-│   └── IEEE_SUBMISSION_GUIDE.md   # Step-by-step submission & compilation walkthrough
-├── setup_gpu.sh                   # Automated Linux/CUDA environment installation script
-└── README.md
-```
-
----
-
-## License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-<div align="center">
-  <sub>AVSA: Autonomous Video Surveillance Agents • Built with PyTorch · Ultralytics · SEA-RAFT · Gemini · FastAPI · React</sub>
-</div>

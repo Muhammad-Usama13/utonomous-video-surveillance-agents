@@ -5,10 +5,11 @@ import { useTheme } from '../context/ThemeContext'
 import MotionGuideModal from './MotionGuideModal'
 
 const links = [
-  { to: '/',          icon: '📊',  label: 'Dashboard',   desc: 'Live security stats' },
-  { to: '/upload',    icon: '📤',  label: 'Upload Video', desc: 'AI inference pipeline' },
-  { to: '/sessions',  icon: '📁',  label: 'Archive',      desc: 'All recorded sessions' },
-  { to: '/incidents', icon: '🚨',  label: 'Incidents',    desc: 'Filterable alert logs' },
+  { to: '/',          icon: '📊',  label: 'Dashboard',             desc: 'Live security stats' },
+  { to: '/upload',    icon: '📤',  label: 'Upload Video',          desc: 'AI inference pipeline' },
+  { to: '/benchmarks', icon: '🔬', label: 'Benchmarks',            desc: 'Results you can re-check' },
+  { to: '/sessions',  icon: '📁',  label: 'Archive',               desc: 'All recorded sessions' },
+  { to: '/incidents', icon: '🚨',  label: 'Incidents',             desc: 'Filterable alert logs' },
 ]
 
 export default function Sidebar() {

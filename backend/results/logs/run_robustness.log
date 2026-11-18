@@ -1,0 +1,84 @@
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=1, 4 methods) ===
+  [ 1/12] Test001: 180 frames (18s elapsed, 180 total)
+  [ 2/12] Test002: 180 frames (31s elapsed, 360 total)
+  [ 3/12] Test003: 150 frames (41s elapsed, 510 total)
+  [ 4/12] Test004: 180 frames (55s elapsed, 690 total)
+  [ 5/12] Test005: 150 frames (66s elapsed, 840 total)
+  [ 6/12] Test006: 180 frames (79s elapsed, 1020 total)
+  [ 7/12] Test007: 180 frames (93s elapsed, 1200 total)
+  [ 8/12] Test008: 180 frames (108s elapsed, 1380 total)
+  [ 9/12] Test009: 120 frames (117s elapsed, 1500 total)
+  [10/12] Test010: 150 frames (128s elapsed, 1650 total)
+  [11/12] Test011: 180 frames (141s elapsed, 1830 total)
+  [12/12] Test012: 180 frames (154s elapsed, 2010 total)
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=1, 4 methods) ===
+  [ 1/12] Test001: 180 frames (17s elapsed, 180 total)
+  [ 2/12] Test002: 180 frames (30s elapsed, 360 total)
+  [ 3/12] Test003: 150 frames (42s elapsed, 510 total)
+  [ 4/12] Test004: 180 frames (56s elapsed, 690 total)
+  [ 5/12] Test005: 150 frames (67s elapsed, 840 total)
+  [ 6/12] Test006: 180 frames (80s elapsed, 1020 total)
+  [ 7/12] Test007: 180 frames (93s elapsed, 1200 total)
+  [ 8/12] Test008: 180 frames (106s elapsed, 1380 total)
+  [ 9/12] Test009: 120 frames (115s elapsed, 1500 total)
+  [10/12] Test010: 150 frames (126s elapsed, 1650 total)
+  [11/12] Test011: 180 frames (139s elapsed, 1830 total)
+  [12/12] Test012: 180 frames (152s elapsed, 2010 total)
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=1, 4 methods) ===
+  [ 1/12] Test001: 180 frames (15s elapsed, 180 total)
+  [ 2/12] Test002: 180 frames (27s elapsed, 360 total)
+  [ 3/12] Test003: 150 frames (37s elapsed, 510 total)
+  [ 4/12] Test004: 180 frames (49s elapsed, 690 total)
+  [ 5/12] Test005: 150 frames (59s elapsed, 840 total)
+  [ 6/12] Test006: 180 frames (71s elapsed, 1020 total)
+  [ 7/12] Test007: 180 frames (83s elapsed, 1200 total)
+  [ 8/12] Test008: 180 frames (95s elapsed, 1380 total)
+  [ 9/12] Test009: 120 frames (102s elapsed, 1500 total)
+  [10/12] Test010: 150 frames (112s elapsed, 1650 total)
+  [11/12] Test011: 180 frames (124s elapsed, 1830 total)
+  [12/12] Test012: 180 frames (135s elapsed, 2010 total)
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=1, 4 methods) ===
+  [ 1/12] Test001: 180 frames (15s elapsed, 180 total)
+  [ 2/12] Test002: 180 frames (27s elapsed, 360 total)
+  [ 3/12] Test003: 150 frames (37s elapsed, 510 total)
+  [ 4/12] Test004: 180 frames (49s elapsed, 690 total)
+  [ 5/12] Test005: 150 frames (59s elapsed, 840 total)
+  [ 6/12] Test006: 180 frames (71s elapsed, 1020 total)
+  [ 7/12] Test007: 180 frames (84s elapsed, 1200 total)
+  [ 8/12] Test008: 180 frames (96s elapsed, 1380 total)
+  [ 9/12] Test009: 120 frames (104s elapsed, 1500 total)
+  [10/12] Test010: 150 frames (114s elapsed, 1650 total)
+  [11/12] Test011: 180 frames (127s elapsed, 1830 total)
+  [12/12] Test012: 180 frames (139s elapsed, 2010 total)

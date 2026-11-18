@@ -1,0 +1,109 @@
+[GPU] CUDA available — NVIDIA GeForce RTX 4050 Laptop GPU
+[GPU] VRAM: 6.1 GB
+[MotionAgent] CUDA device: NVIDIA GeForce RTX 4050 Laptop GPU
+[MotionAgent] SEA-RAFT modules loaded ✓
+[VisionAgent] yolov8m.pt loaded on cuda (FP16 via inference ✓)
+[MotionAgent] Using manual weights: Tartan-C-T-TSKH-spring540x960-M.pth
+[MotionAgent] SEA-RAFT-M ready on cuda (FP32 ✓)
+
+=== UCSD Ped2  (stride k=3, 8 methods) ===
+  [calibration] ped2: 16 training clips, 834 frames, 38s
+  [ 1/12] Test001: 60 frames (4s elapsed, 180 total)
+  [ 2/12] Test002: 60 frames (8s elapsed, 360 total)
+  [ 3/12] Test003: 50 frames (11s elapsed, 510 total)
+  [ 4/12] Test004: 60 frames (15s elapsed, 690 total)
+  [ 5/12] Test005: 50 frames (18s elapsed, 840 total)
+  [ 6/12] Test006: 60 frames (22s elapsed, 1020 total)
+  [ 7/12] Test007: 60 frames (26s elapsed, 1200 total)
+  [ 8/12] Test008: 60 frames (30s elapsed, 1380 total)
+  [ 9/12] Test009: 40 frames (33s elapsed, 1500 total)
+  [10/12] Test010: 50 frames (36s elapsed, 1650 total)
+  [11/12] Test011: 60 frames (40s elapsed, 1830 total)
+  [12/12] Test012: 60 frames (44s elapsed, 2010 total)
+  MOG2 foreground ratio                  AUROC=0.7524 [0.568,0.871] AP=0.9038  px-AUROC=0.9522 px-AP=0.1084
+  Farneback Q75                          AUROC=0.8154 [0.761,0.883] AP=0.9528  px-AUROC=0.9672 px-AP=0.3322
+  Farneback P99                          AUROC=0.9166 [0.840,0.958] AP=0.9817  px-AUROC=0.9672 px-AP=0.3322
+  Linear fusion (v1)                     AUROC=0.5784 [0.460,0.719] AP=0.8833  px-AUROC=0.9365 px-AP=0.4082
+  AVSA motion-only                       AUROC=0.7264 [0.587,0.858] AP=0.9341  px-AUROC=0.9703 px-AP=0.6304
+  AVSA                                   AUROC=0.8484 [0.707,0.957] AP=0.9675  px-AUROC=0.9772 px-AP=0.7343
+  AVSA motion-only (train-calibrated)    AUROC=0.8979 [0.827,0.951] AP=0.9770  px-AUROC=0.9710 px-AP=0.6471
+  AVSA (train-calibrated)                AUROC=0.9079 [0.828,0.970] AP=0.9803  px-AUROC=0.9774 px-AP=0.7367
+
+=== UCSD Ped1  (stride k=3, 8 methods) ===
+  [calibration] ped1: 34 training clips, 2244 frames, 60s
+  [ 1/36] Test001: 67 frames (2s elapsed, 200 total)
+  [ 2/36] Test002: 67 frames (6s elapsed, 400 total)
+  [ 3/36] Test003: 67 frames (8s elapsed, 600 total)
+  [ 4/36] Test004: 67 frames (11s elapsed, 800 total)
+  [ 5/36] Test005: 67 frames (13s elapsed, 1000 total)
+  [ 6/36] Test006: 67 frames (16s elapsed, 1200 total)
+  [ 7/36] Test007: 67 frames (19s elapsed, 1400 total)
+  [ 8/36] Test008: 67 frames (21s elapsed, 1600 total)
+  [ 9/36] Test009: 67 frames (23s elapsed, 1800 total)
+  [10/36] Test010: 67 frames (26s elapsed, 2000 total)
+  [11/36] Test011: 67 frames (28s elapsed, 2200 total)
+  [12/36] Test012: 67 frames (31s elapsed, 2400 total)
+  [13/36] Test013: 67 frames (33s elapsed, 2600 total)
+  [14/36] Test014: 67 frames (35s elapsed, 2800 total)
+  [15/36] Test015: 67 frames (38s elapsed, 3000 total)
+  [16/36] Test016: 67 frames (40s elapsed, 3200 total)
+  [17/36] Test017: 67 frames (42s elapsed, 3400 total)
+  [18/36] Test018: 67 frames (45s elapsed, 3600 total)
+  [19/36] Test019: 67 frames (47s elapsed, 3800 total)
+  [20/36] Test020: 67 frames (49s elapsed, 4000 total)
+  [21/36] Test021: 67 frames (52s elapsed, 4200 total)
+  [22/36] Test022: 67 frames (54s elapsed, 4400 total)
+  [23/36] Test023: 67 frames (56s elapsed, 4600 total)
+  [24/36] Test024: 67 frames (59s elapsed, 4800 total)
+  [25/36] Test025: 67 frames (61s elapsed, 5000 total)
+  [26/36] Test026: 67 frames (63s elapsed, 5200 total)
+  [27/36] Test027: 67 frames (66s elapsed, 5400 total)
+  [28/36] Test028: 67 frames (68s elapsed, 5600 total)
+  [29/36] Test029: 67 frames (70s elapsed, 5800 total)
+  [30/36] Test030: 67 frames (72s elapsed, 6000 total)
+  [31/36] Test031: 67 frames (75s elapsed, 6200 total)
+  [32/36] Test032: 67 frames (77s elapsed, 6400 total)
+  [33/36] Test033: 67 frames (79s elapsed, 6600 total)
+  [34/36] Test034: 67 frames (82s elapsed, 6800 total)
+  [35/36] Test035: 67 frames (84s elapsed, 7000 total)
+  [36/36] Test036: 67 frames (86s elapsed, 7200 total)
+  MOG2 foreground ratio                  AUROC=0.6505 [0.578,0.732] AP=0.6557  px-AUROC=0.9672 px-AP=0.0822
+  Farneback Q75                          AUROC=0.6725 [0.614,0.730] AP=0.7366  px-AUROC=0.9604 px-AP=0.1634
+  Farneback P99                          AUROC=0.7131 [0.651,0.771] AP=0.7660  px-AUROC=0.9604 px-AP=0.1634
+  Linear fusion (v1)                     AUROC=0.6420 [0.574,0.711] AP=0.7013  px-AUROC=0.8838 px-AP=0.2268
+  AVSA motion-only                       AUROC=0.6702 [0.602,0.734] AP=0.7003  px-AUROC=0.9151 px-AP=0.2680
+  AVSA                                   AUROC=0.7234 [0.657,0.782] AP=0.7776  px-AUROC=0.9387 px-AP=0.4666
+  AVSA motion-only (train-calibrated)    AUROC=0.7185 [0.666,0.768] AP=0.7586  px-AUROC=0.9123 px-AP=0.2965
+  AVSA (train-calibrated)                AUROC=0.7526 [0.698,0.805] AP=0.8126  px-AUROC=0.9371 px-AP=0.4889
+
+=== CUHK Avenue  (stride k=3, 8 methods) ===
+  [calibration] avenue: 16 training clips, 3714 frames, 321s
+  [ 1/21] Test01: 480 frames (70s elapsed, 1439 total)
+  [ 2/21] Test02: 404 frames (127s elapsed, 2650 total)
+  [ 3/21] Test03: 308 frames (171s elapsed, 3573 total)
+  [ 4/21] Test04: 316 frames (215s elapsed, 4520 total)
+  [ 5/21] Test05: 336 frames (262s elapsed, 5527 total)
+  [ 6/21] Test06: 428 frames (323s elapsed, 6810 total)
+  [ 7/21] Test07: 202 frames (351s elapsed, 7415 total)
+  [ 8/21] Test08: 12 frames (353s elapsed, 7451 total)
+  [ 9/21] Test09: 392 frames (408s elapsed, 8626 total)
+  [10/21] Test10: 281 frames (449s elapsed, 9467 total)
+  [11/21] Test11: 158 frames (471s elapsed, 9939 total)
+  [12/21] Test12: 424 frames (530s elapsed, 11210 total)
+  [13/21] Test13: 183 frames (556s elapsed, 11759 total)
+  [14/21] Test14: 169 frames (579s elapsed, 12266 total)
+  [15/21] Test15: 334 frames (627s elapsed, 13267 total)
+  [16/21] Test16: 247 frames (662s elapsed, 14007 total)
+  [17/21] Test17: 142 frames (682s elapsed, 14433 total)
+  [18/21] Test18: 98 frames (696s elapsed, 14727 total)
+  [19/21] Test19: 83 frames (708s elapsed, 14975 total)
+  [20/21] Test20: 91 frames (721s elapsed, 15248 total)
+  [21/21] Test21: 26 frames (724s elapsed, 15324 total)
+  MOG2 foreground ratio                  AUROC=0.7892 [0.683,0.887] AP=0.5455  px-AUROC=0.8960 px-AP=0.2195
+  Farneback Q75                          AUROC=0.6825 [0.600,0.770] AP=0.4513  px-AUROC=0.8752 px-AP=0.1745
+  Farneback P99                          AUROC=0.7225 [0.637,0.810] AP=0.4997  px-AUROC=0.8752 px-AP=0.1745
+  Linear fusion (v1)                     AUROC=0.6700 [0.599,0.734] AP=0.3620  px-AUROC=0.6691 px-AP=0.1784
+  AVSA motion-only                       AUROC=0.6640 [0.618,0.703] AP=0.3458  px-AUROC=0.7582 px-AP=0.2156
+  AVSA                                   AUROC=0.6723 [0.624,0.717] AP=0.3577  px-AUROC=0.7589 px-AP=0.2187
+  AVSA motion-only (train-calibrated)    AUROC=0.6766 [0.624,0.724] AP=0.3693  px-AUROC=0.7603 px-AP=0.2173
+  AVSA (train-calibrated)                AUROC=0.6853 [0.631,0.738] AP=0.3823  px-AUROC=0.7609 px-AP=0.2205

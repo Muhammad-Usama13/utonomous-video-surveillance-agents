@@ -6,6 +6,7 @@ import Upload     from './pages/Upload'
 import Sessions   from './pages/Sessions'
 import Incidents  from './pages/Incidents'
 import VideoPlayer from './pages/VideoPlayer'
+import Benchmarks from './pages/Benchmarks'
 
 export default function App() {
   return (
@@ -16,8 +17,10 @@ export default function App() {
           <Routes>
             <Route path="/"                       element={<Dashboard />}  />
             <Route path="/upload"                 element={<Upload />}     />
+            <Route path="/benchmarks"             element={<Benchmarks />} />
             <Route path="/sessions"               element={<Sessions />}   />
             <Route path="/sessions/:sessionId"    element={<VideoPlayer />}/>
+            <Route path="/player/:sessionId"      element={<VideoPlayer />}/>
             <Route path="/incidents"              element={<Incidents />}  />
           </Routes>
         </main>
